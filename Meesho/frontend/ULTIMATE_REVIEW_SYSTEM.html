@@ -1,0 +1,2650 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meesho Ultimate Review System - Fixed Version</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        padding: 20px;
+      }
+      .container {
+        max-width: 1600px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+      .header {
+        background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+        color: white;
+        padding: 30px;
+        text-align: center;
+      }
+      .header h1 {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+      }
+      .content {
+        padding: 30px;
+      }
+      .tabs {
+        display: flex;
+        margin-bottom: 30px;
+        border-bottom: 2px solid #eee;
+      }
+      .tab {
+        padding: 15px 30px;
+        cursor: pointer;
+        border: none;
+        background: none;
+        font-size: 1.1em;
+        font-weight: 600;
+        color: #666;
+        transition: all 0.3s;
+      }
+      .tab.active {
+        color: #ff6b35;
+        border-bottom: 3px solid #ff6b35;
+      }
+      .tab-content {
+        display: none;
+      }
+      .tab-content.active {
+        display: block;
+      }
+      .card {
+        background: white;
+        border-radius: 10px;
+        padding: 25px;
+        margin-bottom: 20px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        border-left: 5px solid #ff6b35;
+      }
+      .form-group {
+        margin-bottom: 20px;
+      }
+      .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+        color: #333;
+      }
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        width: 100%;
+        padding: 12px;
+        border: 2px solid #ddd;
+        border-radius: 8px;
+        font-size: 1em;
+      }
+      .form-group input:focus,
+      .form-group select:focus,
+      .form-group textarea:focus {
+        outline: none;
+        border-color: #ff6b35;
+      }
+      .btn {
+        background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 1em;
+        font-weight: 600;
+        margin-right: 10px;
+        margin-bottom: 10px;
+      }
+      .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(255, 107, 53, 0.4);
+      }
+      .btn-success {
+        background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+      }
+      .btn-info {
+        background: linear-gradient(135deg, #17a2b8 0%, #6f42c1 100%);
+      }
+      .btn-warning {
+        background: linear-gradient(135deg, #ffc107 0%, #fd7e14 100%);
+      }
+      .result {
+        margin-top: 20px;
+        padding: 20px;
+        border-radius: 8px;
+        font-weight: 500;
+      }
+      .success {
+        background: #d4edda;
+        color: #155724;
+        border: 1px solid #c3e6cb;
+      }
+      .error {
+        background: #f8d7da;
+        color: #721c24;
+        border: 1px solid #f5c6cb;
+      }
+      .info {
+        background: #d1ecf1;
+        color: #0c5460;
+        border: 1px solid #bee5eb;
+      }
+      .review-item {
+        background: #f8f9fa;
+        border: 1px solid #dee2e6;
+        border-radius: 8px;
+        padding: 15px;
+        margin: 10px 0;
+      }
+      .review-rating {
+        color: #ffc107;
+        font-size: 1.2em;
+      }
+      .sentiment-positive {
+        color: #28a745;
+        font-weight: 600;
+      }
+      .sentiment-negative {
+        color: #dc3545;
+        font-weight: 600;
+      }
+      .sentiment-neutral {
+        color: #6c757d;
+        font-weight: 600;
+      }
+      .loading {
+        text-align: center;
+        padding: 20px;
+        color: #666;
+      }
+      .hidden {
+        display: none;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+      }
+      .category-card {
+        background: white;
+        border: 2px solid #eee;
+        border-radius: 10px;
+        padding: 20px;
+        cursor: pointer;
+        transition: all 0.3s;
+      }
+      .category-card:hover {
+        border-color: #ff6b35;
+        transform: translateY(-2px);
+      }
+      .category-card.selected {
+        border-color: #ff6b35;
+        background: #fff3cd;
+      }
+      .search-bar {
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+      .search-input {
+        flex: 1;
+        padding: 12px;
+        border: 2px solid #ddd;
+        border-radius: 25px;
+        font-size: 1.1em;
+      }
+      .search-input:focus {
+        outline: none;
+        border-color: #ff6b35;
+      }
+      .search-btn {
+        background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 1em;
+        font-weight: 600;
+      }
+      .product-list {
+        max-height: 300px;
+        overflow-y: auto;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        background: white;
+      }
+      .product-item {
+        padding: 15px;
+        border-bottom: 1px solid #eee;
+        cursor: pointer;
+        transition: background 0.2s;
+      }
+      .product-item:hover {
+        background: #f8f9fa;
+      }
+      .product-item.selected {
+        background: #fff3cd;
+        border-left: 4px solid #ffc107;
+      }
+      .product-name {
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 5px;
+      }
+      .product-details {
+        font-size: 0.9em;
+        color: #666;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>🎯 Meesho Ultimate Review System</h1>
+        <p>Complete AI-Powered Review Analysis & Management Platform</p>
+      </div>
+
+      <div class="content">
+        <div class="tabs">
+          <button class="tab active" onclick="showTab('search')">
+            🔍 Search Reviews
+          </button>
+          <button class="tab" onclick="showTab('add-review')">
+            ➕ Add Review
+          </button>
+          <button class="tab" onclick="showTab('voice-review')">
+            🎤 Voice Review
+          </button>
+          <button class="tab" onclick="showTab('categories')">
+            📊 Categories
+          </button>
+          <button class="tab" onclick="showTab('all-reviews')">
+            📝 All Reviews
+          </button>
+          <button class="tab" onclick="showTab('analytics')">
+            📈 Analytics
+          </button>
+        </div>
+
+        <!-- Search Reviews Tab -->
+        <div id="search" class="tab-content active">
+          <div class="card">
+            <h3>🔍 Search Reviews</h3>
+            <div class="form-group">
+              <label>Select Product:</label>
+              <div id="productList" class="product-list"></div>
+            </div>
+            <div class="search-bar">
+              <input
+                type="text"
+                id="reviewSearchQuery"
+                placeholder="Search reviews by keywords..."
+                class="search-input"
+              />
+              <select id="ratingFilter">
+                <option value="">All Ratings</option>
+                <option value="5">5 Stars</option>
+                <option value="4">4 Stars</option>
+                <option value="3">3 Stars</option>
+                <option value="2">2 Stars</option>
+                <option value="1">1 Star</option>
+              </select>
+              <select id="sentimentFilter">
+                <option value="">All Sentiments</option>
+                <option value="positive">Positive</option>
+                <option value="negative">Negative</option>
+                <option value="neutral">Neutral</option>
+              </select>
+              <select id="translateToLanguage">
+                <option value="">Original Language</option>
+                <option value="en">English</option>
+                <option value="hi">Hindi</option>
+                <option value="bn">Bengali</option>
+                <option value="ta">Tamil</option>
+                <option value="te">Telugu</option>
+                <option value="ml">Malayalam</option>
+                <option value="kn">Kannada</option>
+                <option value="gu">Gujarati</option>
+                <option value="mr">Marathi</option>
+                <option value="pa">Punjabi</option>
+              </select>
+              <button class="btn search-btn" onclick="searchReviews()">
+                Search
+              </button>
+            </div>
+            <div id="searchResults"></div>
+          </div>
+        </div>
+
+        <!-- Add Review Tab -->
+        <div id="add-review" class="tab-content">
+          <div class="card">
+            <h3>➕ Add Text Review</h3>
+            <div class="form-group">
+              <label>Select Product:</label>
+              <div id="addReviewProductList" class="product-list"></div>
+            </div>
+            <div class="form-group">
+              <label>Rating:</label>
+              <select id="reviewRating">
+                <option value="5">5 Stars - Excellent</option>
+                <option value="4">4 Stars - Good</option>
+                <option value="3">3 Stars - Average</option>
+                <option value="2">2 Stars - Poor</option>
+                <option value="1">1 Star - Terrible</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Review Title:</label>
+              <input
+                type="text"
+                id="reviewTitle"
+                placeholder="Enter review title..."
+              />
+            </div>
+            <div class="form-group">
+              <label>Review Text:</label>
+              <textarea
+                id="reviewText"
+                rows="4"
+                placeholder="Write your review..."
+              ></textarea>
+            </div>
+            <div class="form-group">
+              <label>Language:</label>
+              <select id="reviewLanguage">
+                <option value="en">English</option>
+                <option value="hi">Hindi</option>
+                <option value="bn">Bengali</option>
+                <option value="ta">Tamil</option>
+                <option value="te">Telugu</option>
+              </select>
+            </div>
+            <button class="btn btn-success" onclick="addReview()">
+              Add Review
+            </button>
+          </div>
+        </div>
+
+        <!-- Voice Review Tab -->
+        <div id="voice-review" class="tab-content">
+          <div class="card">
+            <h3>🎤 Voice Review</h3>
+            <div class="form-group">
+              <label>Select Product:</label>
+              <div id="voiceProductList" class="product-list"></div>
+            </div>
+            <div class="form-group">
+              <label>Rating:</label>
+              <select id="voiceRating">
+                <option value="5">5 Stars - Excellent</option>
+                <option value="4">4 Stars - Good</option>
+                <option value="3">3 Stars - Average</option>
+                <option value="2">2 Stars - Poor</option>
+                <option value="1">1 Star - Terrible</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Review Title:</label>
+              <input
+                type="text"
+                id="voiceTitle"
+                placeholder="Enter review title..."
+              />
+            </div>
+            <div class="form-group">
+              <label>Review Text:</label>
+              <textarea
+                id="voiceText"
+                rows="4"
+                placeholder="Enter review text or leave blank for voice transcription..."
+              ></textarea>
+            </div>
+            <div class="form-group">
+              <label>Language:</label>
+              <select id="voiceLanguage">
+                <option value="en">English</option>
+                <option value="hi">Hindi</option>
+                <option value="bn">Bengali</option>
+                <option value="ta">Tamil</option>
+                <option value="te">Telugu</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Record Voice Review:</label>
+              <div
+                style="
+                  display: flex;
+                  gap: 10px;
+                  align-items: center;
+                  margin-bottom: 10px;
+                "
+              >
+                <button
+                  class="btn btn-warning"
+                  id="recordBtn"
+                  onclick="startRecording()"
+                >
+                  🎤 Start Recording
+                </button>
+                <button
+                  class="btn btn-danger"
+                  id="stopBtn"
+                  onclick="stopRecording()"
+                  style="display: none"
+                >
+                  ⏹️ Stop Recording
+                </button>
+                <button
+                  class="btn btn-info"
+                  onclick="testVoiceFeatures()"
+                  style="margin-left: 10px"
+                >
+                  🔧 Test Voice
+                </button>
+                <span id="recordingStatus" style="color: #666"></span>
+              </div>
+              <div id="audioPreview" style="display: none; margin: 10px 0">
+                <audio id="recordedAudio" controls style="width: 100%"></audio>
+                <div
+                  id="transcriptionPreview"
+                  style="
+                    margin-top: 10px;
+                    padding: 10px;
+                    background: #f8f9fa;
+                    border-radius: 5px;
+                    display: none;
+                  "
+                >
+                  <strong>Transcription Preview:</strong>
+                  <p id="transcriptionText" style="margin: 5px 0"></p>
+                  <button class="btn btn-success" onclick="useTranscription()">
+                    Use This Transcription
+                  </button>
+                  <button
+                    class="btn btn-secondary"
+                    onclick="editTranscription()"
+                  >
+                    Edit Transcription
+                  </button>
+                  <button class="btn btn-info" onclick="retryTranscription()">
+                    Retry Transcription
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Or upload audio file:</label>
+              <input
+                type="file"
+                id="audioFile"
+                accept="audio/*"
+                onchange="handleFileUpload()"
+              />
+            </div>
+            <button class="btn btn-success" onclick="processVoiceReview()">
+              Process Voice Review
+            </button>
+            <button class="btn btn-info" onclick="addVoiceReviewDirectly()">
+              Add Text Review (No Audio)
+            </button>
+          </div>
+        </div>
+
+        <!-- Categories Tab -->
+        <div id="categories" class="tab-content">
+          <div class="card">
+            <h3>📊 Review Categories</h3>
+            <div class="form-group">
+              <label>Select Product:</label>
+              <div id="categoryProductList" class="product-list"></div>
+            </div>
+            <button class="btn" onclick="loadCategories()">
+              Load Categories
+            </button>
+            <button class="btn btn-info" onclick="refreshCategories()">
+              Refresh
+            </button>
+            <div id="categoriesDisplay" class="hidden">
+              <h4>Category Insights:</h4>
+              <div id="categoryGrid" class="grid"></div>
+            </div>
+            <div id="categoryReviewsDisplay" class="hidden">
+              <h4>Reviews in Selected Category:</h4>
+              <button
+                class="btn btn-info"
+                onclick="goBackToCategories()"
+                style="margin-bottom: 15px"
+              >
+                ← Back to Categories
+              </button>
+              <div id="categoryReviewsList"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- All Reviews Tab -->
+        <div id="all-reviews" class="tab-content">
+          <div class="card">
+            <h3>📝 All Reviews</h3>
+            <div class="form-group">
+              <label>Select Product:</label>
+              <div id="allReviewsProductList" class="product-list"></div>
+            </div>
+            <div class="form-group">
+              <label>Filter by Rating:</label>
+              <select id="allReviewsRatingFilter">
+                <option value="">All Ratings</option>
+                <option value="5">5 Stars</option>
+                <option value="4">4 Stars</option>
+                <option value="3">3 Stars</option>
+                <option value="2">2 Stars</option>
+                <option value="1">1 Star</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Filter by Language:</label>
+              <select id="allReviewsLanguageFilter">
+                <option value="">All Languages</option>
+                <option value="en">English</option>
+                <option value="hi">Hindi</option>
+                <option value="bn">Bengali</option>
+                <option value="ta">Tamil</option>
+                <option value="te">Telugu</option>
+                <option value="ml">Malayalam</option>
+                <option value="kn">Kannada</option>
+                <option value="gu">Gujarati</option>
+                <option value="mr">Marathi</option>
+                <option value="pa">Punjabi</option>
+              </select>
+            </div>
+            <button class="btn" onclick="loadAllReviews()">
+              Load All Reviews
+            </button>
+            <button class="btn btn-info" onclick="refreshAllReviews()">
+              Refresh
+            </button>
+            <div id="allReviewsDisplay"></div>
+          </div>
+        </div>
+
+        <!-- Analytics Tab -->
+        <div id="analytics" class="tab-content">
+          <div class="card">
+            <h3>📈 Analytics Dashboard</h3>
+            <div class="form-group">
+              <label>Select Product:</label>
+              <div id="analyticsProductList" class="product-list"></div>
+            </div>
+            <button class="btn" onclick="loadAnalytics()">
+              Load Analytics
+            </button>
+            <div id="analyticsDisplay"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Global variables
+      const API_BASE = "http://localhost:3000";
+      let selectedProduct = null;
+      let products = [];
+      let mediaRecorder = null;
+      let audioChunks = [];
+      let recordedBlob = null;
+
+      // Initialize the application
+      document.addEventListener("DOMContentLoaded", function () {
+        loadProducts();
+      });
+
+      // Tab management
+      function showTab(tabName) {
+        // Hide all tabs
+        document.querySelectorAll(".tab-content").forEach((tab) => {
+          tab.classList.remove("active");
+        });
+        document.querySelectorAll(".tab").forEach((tab) => {
+          tab.classList.remove("active");
+        });
+
+        // Show selected tab
+        document.getElementById(tabName).classList.add("active");
+        event.target.classList.add("active");
+      }
+
+      // Load products
+      async function loadProducts() {
+        try {
+          const response = await fetch(`${API_BASE}/api/products`);
+          const data = await response.json();
+
+          if (data.success) {
+            products = data.data;
+            populateProductLists();
+          } else {
+            showResult("Failed to load products", "error");
+          }
+        } catch (error) {
+          showResult(`Error loading products: ${error.message}`, "error");
+        }
+      }
+
+      // Populate product lists
+      function populateProductLists() {
+        const productLists = [
+          "productList",
+          "addReviewProductList",
+          "voiceProductList",
+          "categoryProductList",
+          "allReviewsProductList",
+          "analyticsProductList",
+        ];
+
+        productLists.forEach((listId) => {
+          const list = document.getElementById(listId);
+          list.innerHTML = "";
+
+          products.forEach((product) => {
+            const item = document.createElement("div");
+            item.className = "product-item";
+            item.innerHTML = `
+                        <div class="product-name">${product.name}</div>
+                        <div class="product-details">${product.category} - ₹${product.price}</div>
+                    `;
+            item.onclick = () => selectProduct(product, listId);
+            list.appendChild(item);
+          });
+        });
+      }
+
+      // Select product
+      function selectProduct(product, listId) {
+        selectedProduct = product;
+
+        // Update visual selection
+        document
+          .querySelectorAll(`#${listId} .product-item`)
+          .forEach((item) => {
+            item.classList.remove("selected");
+          });
+        event.target.closest(".product-item").classList.add("selected");
+
+        showResult(`Selected product: ${product.name}`, "success");
+      }
+
+      // Search reviews function
+      async function searchReviews() {
+        if (!selectedProduct) {
+          showResult("Please select a product first.", "error");
+          return;
+        }
+
+        const query = document.getElementById("reviewSearchQuery").value;
+        const rating = document.getElementById("ratingFilter").value;
+        const sentiment = document.getElementById("sentimentFilter").value;
+        const translateToLanguage = document.getElementById(
+          "translateToLanguage"
+        ).value;
+
+        if (!query.trim()) {
+          showResult("Please enter a search query.", "error");
+          return;
+        }
+
+        showLoading();
+        try {
+          const searchData = {
+            query: query,
+            productId: selectedProduct.id,
+            filters: {
+              rating: rating ? parseInt(rating) : undefined,
+            },
+            limit: 50,
+          };
+
+          const response = await fetch(
+            `${API_BASE}/api/enhanced-reviews/search`,
+            {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(searchData),
+              mode: "cors",
+            }
+          );
+
+          if (!response.ok) {
+            const errorData = await response.json();
+            throw new Error(
+              `HTTP ${response.status}: ${
+                errorData.error || response.statusText
+              }`
+            );
+          }
+
+          const data = await response.json();
+
+          if (
+            data.success &&
+            data.data &&
+            data.data.results &&
+            data.data.results.length > 0
+          ) {
+            let filteredResults = data.data.results;
+
+            // Apply sentiment filtering on frontend
+            if (sentiment) {
+              filteredResults = filteredResults.filter((review) => {
+                let reviewSentiment = review.ai_sentiment || review.sentiment;
+                if (!reviewSentiment) {
+                  // Infer sentiment from rating if AI analysis not available
+                  if (review.rating >= 4) reviewSentiment = "positive";
+                  else if (review.rating <= 2) reviewSentiment = "negative";
+                  else reviewSentiment = "neutral";
+                }
+                return reviewSentiment === sentiment;
+              });
+            }
+
+            if (filteredResults.length > 0) {
+              // Translate reviews if language is selected
+              if (translateToLanguage) {
+                await translateAndDisplayReviews(
+                  filteredResults,
+                  translateToLanguage,
+                  query,
+                  sentiment
+                );
+              } else {
+                displayReviews(filteredResults);
+                showResult(
+                  `Found ${filteredResults.length} reviews for "${query}"${
+                    sentiment ? ` (${sentiment} sentiment)` : ""
+                  }`,
+                  "success"
+                );
+              }
+            } else {
+              showResult(
+                `No ${
+                  sentiment ? sentiment + " " : ""
+                }reviews found for "${query}". Try a different search term or sentiment filter.`,
+                "info"
+              );
+            }
+          } else {
+            showResult(
+              `No results found for "${query}". Try a different search term.`,
+              "info"
+            );
+          }
+        } catch (error) {
+          showResult(`Search failed: ${error.message}`, "error");
+        }
+      }
+
+      // Display reviews function
+      function displayReviews(reviews) {
+        const uniqueReviews = reviews.filter(
+          (review, index, self) =>
+            index === self.findIndex((r) => r.id === review.id)
+        );
+
+        let resultHtml = `<div class="success"><strong>🔍 Search Results (${uniqueReviews.length} reviews):</strong><br><br></div>`;
+
+        if (uniqueReviews.length === 0) {
+          resultHtml += `<div class="info">No reviews found matching your search criteria.</div>`;
+          showResult(resultHtml, "info");
+          return;
+        }
+
+        uniqueReviews.forEach((review, index) => {
+          // Determine sentiment from AI analysis or infer from rating
+          let sentiment = review.ai_sentiment || review.sentiment;
+          if (!sentiment) {
+            if (review.rating >= 4) sentiment = "positive";
+            else if (review.rating <= 2) sentiment = "negative";
+            else sentiment = "neutral";
+          }
+
+          const sentimentClass =
+            sentiment === "positive"
+              ? "sentiment-positive"
+              : sentiment === "negative"
+              ? "sentiment-negative"
+              : "sentiment-neutral";
+          const sentimentIcon =
+            sentiment === "positive"
+              ? "😊"
+              : sentiment === "negative"
+              ? "😞"
+              : "😐";
+
+          // Clean up review text (remove JSON formatting if present)
+          let cleanText = review.text;
+          if (cleanText && cleanText.includes("```json")) {
+            try {
+              const jsonMatch = cleanText.match(/```json\s*(\{.*?\})\s*```/s);
+              if (jsonMatch) {
+                const jsonData = JSON.parse(jsonMatch[1]);
+                cleanText = jsonData.text || cleanText;
+              }
+            } catch (e) {
+              // If JSON parsing fails, use original text
+            }
+          }
+
+          resultHtml += `
+                     <div class="review-item" style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin: 10px 0; background: white;">
+                         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                             <strong>📝 Review ${index + 1}</strong>
+                             <div style="display: flex; align-items: center; gap: 10px;">
+                                 <span class="review-rating" style="color: #ffc107; font-size: 1.2em;">${"★".repeat(
+                                   review.rating
+                                 )}${"☆".repeat(5 - review.rating)}</span>
+                                 <span class="review-sentiment ${sentimentClass}" style="padding: 4px 8px; border-radius: 12px; font-size: 0.9em;">${sentimentIcon} ${sentiment}</span>
+                             </div>
+                         </div>
+                         <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; margin: 10px 0;">
+                             <p><strong>💬 Review Text:</strong><br>${cleanText}</p>
+                             ${
+                               review.original_text
+                                 ? `
+                                 <details style="margin-top: 10px;">
+                                     <summary style="cursor: pointer; color: #666; font-size: 0.9em;">Show original text (${
+                                       review.original_language || "en"
+                                     })</summary>
+                                     <p style="margin-top: 5px; font-style: italic; color: #666;">${
+                                       review.original_text
+                                     }</p>
+                                 </details>
+                             `
+                                 : ""
+                             }
+                         </div>
+                         ${
+                           review.title && !review.title.includes("```json")
+                             ? `<p><strong>📋 Title:</strong> ${review.title}${
+                                 review.original_title
+                                   ? ` <span style="color: #666; font-size: 0.8em;">(Original: ${review.original_title})</span>`
+                                   : ""
+                               }</p>`
+                             : ""
+                         }
+                         <div style="display: flex; gap: 15px; margin-top: 10px; font-size: 0.9em; color: #666;">
+                             <span><strong>🌐 Language:</strong> ${
+                               review.language || "en"
+                             }</span>
+                             <span><strong>⭐ Rating:</strong> ${
+                               review.rating
+                             }/5</span>
+                             <span><strong>📅 Date:</strong> ${new Date(
+                               review.review_date || review.created_at
+                             ).toLocaleDateString()}</span>
+                             ${
+                               review.ai_processed
+                                 ? '<span style="color: #28a745;"><strong>🤖 AI Processed</strong></span>'
+                                 : ""
+                             }
+                         </div>
+                     </div>
+                 `;
+        });
+
+        document.getElementById("searchResults").innerHTML = resultHtml;
+      }
+
+      // Add review function
+      async function addReview() {
+        if (!selectedProduct) {
+          showResult("Please select a product first.", "error");
+          return;
+        }
+
+        const rating = document.getElementById("reviewRating").value;
+        const title = document.getElementById("reviewTitle").value;
+        const text = document.getElementById("reviewText").value;
+        const language = document.getElementById("reviewLanguage").value;
+
+        if (!text.trim()) {
+          showResult("Please enter review text.", "error");
+          return;
+        }
+
+        showLoading();
+        try {
+          const reviewData = {
+            rating: parseInt(rating),
+            title: title,
+            text: text,
+            language: language,
+          };
+
+          const response = await fetch(
+            `${API_BASE}/api/reviews/product/${selectedProduct.id}`,
+            {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(reviewData),
+              mode: "cors",
+            }
+          );
+
+          if (!response.ok) {
+            const errorData = await response.json();
+            throw new Error(
+              `HTTP ${response.status}: ${
+                errorData.error || response.statusText
+              }`
+            );
+          }
+
+          const data = await response.json();
+          showResult(
+            `Review added successfully! Review ID: ${data.data.id}`,
+            "success"
+          );
+
+          // Clear form
+          document.getElementById("reviewTitle").value = "";
+          document.getElementById("reviewText").value = "";
+          document.getElementById("reviewRating").value = "5";
+        } catch (error) {
+          showResult(`Failed to add review: ${error.message}`, "error");
+        }
+      }
+
+      // Process voice review function
+      async function processVoiceReview() {
+        if (!selectedProduct) {
+          showResult("Please select a product first.", "error");
+          return;
+        }
+
+        const language = document.getElementById("voiceLanguage").value;
+        const rating = document.getElementById("voiceRating").value || 5;
+        const title =
+          document.getElementById("voiceTitle").value || "Voice Review";
+        const text = document.getElementById("voiceText").value;
+
+        if (!text || text.trim() === "") {
+          showResult(
+            "Please record audio or enter text for the review.",
+            "error"
+          );
+          return;
+        }
+
+        const audioFile = document.getElementById("audioFile").files[0];
+
+        showLoading();
+        try {
+          const formData = new FormData();
+          if (audioFile) {
+            formData.append("audio", audioFile, "voice-review.wav");
+          }
+          formData.append("product_id", selectedProduct.id);
+          formData.append("language", language);
+          formData.append("rating", rating);
+          formData.append("title", title);
+          formData.append("text", text);
+          formData.append("create_review", "true");
+
+          const response = await fetch(
+            `${API_BASE}/api/enhanced-reviews/voice-input`,
+            {
+              method: "POST",
+              body: formData,
+              mode: "cors",
+            }
+          );
+
+          if (!response.ok) {
+            const errorData = await response.json();
+            throw new Error(
+              `HTTP ${response.status}: ${
+                errorData.error || response.statusText
+              }`
+            );
+          }
+
+          const data = await response.json();
+
+          let successHtml = `
+                     <div class="success">
+                         <h3>🎤 Voice Review Processed Successfully!</h3>
+                         <div style="background: #e8f5e8; padding: 15px; border-radius: 8px; margin: 10px 0;">
+                 `;
+
+          if (data.data && data.data.review_created) {
+            successHtml += `
+                         <p><strong>📝 Review ID:</strong> ${
+                           data.data.review_id || "N/A"
+                         }</p>
+                         <p><strong>⭐ Rating:</strong> ${
+                           data.data.review?.rating || rating
+                         }/5</p>
+                         <p><strong>📋 Title:</strong> ${
+                           data.data.review?.title || title
+                         }</p>
+                         <p><strong>💬 Text:</strong> ${
+                           data.data.review?.text || text
+                         }</p>
+                         <p><strong>🌐 Language:</strong> ${
+                           data.data.review?.language || language
+                         }</p>
+                         <p><strong>✅ Status:</strong> Review saved to dataset successfully!</p>
+                     `;
+          } else {
+            successHtml += `
+                         <p><strong>📝 Transcription:</strong> ${
+                           data.data?.transcription || text
+                         }</p>
+                         <p><strong>🌐 Detected Language:</strong> ${
+                           data.data?.detected_language || language
+                         }</p>
+                         <p><strong>⚠️ Note:</strong> Review may not have been saved to dataset</p>
+                     `;
+          }
+
+          successHtml += `
+                         </div>
+                         <p style="color: #666; font-size: 0.9em;">
+                             The review has been added to the dataset and will appear in search results immediately.
+                         </p>
+                     </div>
+                 `;
+
+          showResult(successHtml, "success");
+
+          // Clear the form
+          document.getElementById("voiceTitle").value = "";
+          document.getElementById("voiceText").value = "";
+          document.getElementById("voiceRating").value = "5";
+          document.getElementById("audioFile").value = "";
+
+          // Clear audio preview
+          document.getElementById("audioPreview").style.display = "none";
+          document.getElementById("transcriptionPreview").style.display =
+            "none";
+        } catch (error) {
+          showResult(
+            `Failed to process voice review: ${error.message}`,
+            "error"
+          );
+        }
+      }
+
+      // Translate and display reviews function
+      async function translateAndDisplayReviews(
+        reviews,
+        targetLanguage,
+        query,
+        sentiment
+      ) {
+        try {
+          showResult("🌐 Translating reviews...", "info");
+
+          // First, get all reviews for the product to translate them
+          const allReviewsResponse = await fetch(
+            `${API_BASE}/api/reviews/product/${selectedProduct.id}`,
+            {
+              method: "GET",
+              headers: { "Content-Type": "application/json" },
+              mode: "cors",
+            }
+          );
+
+          if (!allReviewsResponse.ok) {
+            throw new Error(
+              `Failed to fetch reviews: ${allReviewsResponse.statusText}`
+            );
+          }
+
+          const allReviewsData = await allReviewsResponse.json();
+          const allReviews = allReviewsData.success ? allReviewsData.data : [];
+
+          // Filter reviews that match the search query
+          const matchingReviews = allReviews.filter((review) => {
+            const searchText = query.toLowerCase();
+            const reviewText = (review.text || "").toLowerCase();
+            const reviewTitle = (review.title || "").toLowerCase();
+            return (
+              reviewText.includes(searchText) ||
+              reviewTitle.includes(searchText)
+            );
+          });
+
+          if (matchingReviews.length === 0) {
+            displayReviews([]);
+            showResult(`No reviews found for "${query}"`, "info");
+            return;
+          }
+
+          // Apply sentiment filtering
+          let filteredReviews = matchingReviews;
+          if (sentiment) {
+            filteredReviews = matchingReviews.filter((review) => {
+              let reviewSentiment = review.ai_sentiment || review.sentiment;
+              if (!reviewSentiment) {
+                if (review.rating >= 4) reviewSentiment = "positive";
+                else if (review.rating <= 2) reviewSentiment = "negative";
+                else reviewSentiment = "neutral";
+              }
+              return reviewSentiment === sentiment;
+            });
+          }
+
+          if (filteredReviews.length === 0) {
+            displayReviews([]);
+            showResult(
+              `No ${
+                sentiment ? sentiment + " " : ""
+              }reviews found for "${query}"`,
+              "info"
+            );
+            return;
+          }
+
+          // Prepare reviews for translation
+          const reviewsToTranslate = filteredReviews.map((review) => ({
+            id: review.id,
+            text: review.text,
+            title: review.title || "Review",
+            language: review.language || "en",
+          }));
+
+          const translationData = {
+            reviews: reviewsToTranslate,
+            target_language: targetLanguage,
+            translate_title: true,
+            translate_metadata: false,
+          };
+
+          console.log("🌐 Translating reviews:", {
+            count: reviewsToTranslate.length,
+            targetLanguage: targetLanguage,
+            translationData: translationData,
+          });
+
+          const response = await fetch(
+            `${API_BASE}/api/enhanced-reviews/translate`,
+            {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(translationData),
+              mode: "cors",
+            }
+          );
+
+          if (!response.ok) {
+            const errorData = await response.json();
+            console.error("Translation error:", errorData);
+
+            // Check if it's a quota error and provide helpful message
+            if (
+              response.status === 429 ||
+              (errorData.error && errorData.error.includes("quota"))
+            ) {
+              console.warn(
+                "Translation API quota exceeded, using fallback translation"
+              );
+              // Continue with fallback - don't throw error
+            } else {
+              throw new Error(
+                `Translation failed: ${
+                  errorData.error || response.statusText
+                }. Details: ${JSON.stringify(errorData)}`
+              );
+            }
+          }
+
+          const translationResult = await response.json();
+          console.log("🌐 Translation response:", translationResult);
+
+          if (translationResult.success && translationResult.data.results) {
+            // Create a map of translated reviews
+            const translatedMap = {};
+            if (
+              translationResult.data.results.successful &&
+              translationResult.data.results.successful.length > 0
+            ) {
+              translationResult.data.results.successful.forEach((item) => {
+                if (item.translation) {
+                  translatedMap[item.review_id] = item.translation;
+                }
+              });
+
+              // Update original reviews with translated text
+              const translatedReviews = filteredReviews.map((review) => {
+                const translated = translatedMap[review.id];
+                if (translated) {
+                  return {
+                    ...review,
+                    text: translated.translated_text,
+                    title: translated.translated_title || review.title,
+                    language: targetLanguage,
+                    original_text: review.text,
+                    original_title: review.title,
+                    original_language: review.language || "en",
+                  };
+                }
+                return review;
+              });
+
+              displayReviews(translatedReviews);
+
+              // Check if fallback translation was used
+              const usedFallback =
+                translationResult.data.results.successful.some(
+                  (item) =>
+                    item.translation &&
+                    item.translation.translation_metadata &&
+                    item.translation.translation_metadata
+                      .translation_service === "fallback"
+                );
+
+              let message = `Found ${
+                translatedReviews.length
+              } reviews for "${query}"${
+                sentiment ? ` (${sentiment} sentiment)` : ""
+              } - Translated to ${getLanguageName(targetLanguage)}`;
+
+              if (usedFallback) {
+                message += " (using fallback translation)";
+              }
+
+              showResult(message, usedFallback ? "info" : "success");
+            } else {
+              // No successful translations
+              displayReviews(filteredReviews);
+              showResult(
+                `Found ${filteredReviews.length} reviews for "${query}"${
+                  sentiment ? ` (${sentiment} sentiment)` : ""
+                } - No translations available, showing original language`,
+                "info"
+              );
+            }
+          } else {
+            // Fallback to original reviews if translation fails
+            displayReviews(filteredReviews);
+            showResult(
+              `Found ${filteredReviews.length} reviews for "${query}"${
+                sentiment ? ` (${sentiment} sentiment)` : ""
+              } - Translation failed, showing original language`,
+              "info"
+            );
+          }
+        } catch (error) {
+          // Fallback to original reviews if translation fails
+          displayReviews(reviews);
+
+          // Provide more helpful error messages
+          let errorMessage = `Found ${reviews.length} reviews for "${query}"${
+            sentiment ? ` (${sentiment} sentiment)` : ""
+          }`;
+
+          if (
+            error.message.includes("quota") ||
+            error.message.includes("429")
+          ) {
+            errorMessage +=
+              " - Translation service temporarily unavailable (using fallback translation)";
+            showResult(errorMessage, "info");
+          } else {
+            errorMessage += ` - Translation failed: ${error.message}`;
+            showResult(errorMessage, "error");
+          }
+        }
+      }
+
+      // Get language name from code
+      function getLanguageName(code) {
+        const languages = {
+          en: "English",
+          hi: "Hindi",
+          bn: "Bengali",
+          ta: "Tamil",
+          te: "Telugu",
+          ml: "Malayalam",
+          kn: "Kannada",
+          gu: "Gujarati",
+          mr: "Marathi",
+          pa: "Punjabi",
+        };
+        return languages[code] || code;
+      }
+
+      // Add voice review directly function
+      async function addVoiceReviewDirectly() {
+        if (!selectedProduct) {
+          showResult("Please select a product first.", "error");
+          return;
+        }
+
+        const language = document.getElementById("voiceLanguage").value;
+        const rating = document.getElementById("voiceRating").value || 5;
+        const title =
+          document.getElementById("voiceTitle").value || "Text Review";
+        const text =
+          document.getElementById("voiceText").value ||
+          "Text review submitted successfully";
+
+        if (!text.trim()) {
+          showResult("Please enter review text.", "error");
+          return;
+        }
+
+        showLoading();
+        try {
+          const formData = new FormData();
+          formData.append("product_id", selectedProduct.id);
+          formData.append("language", language);
+          formData.append("rating", rating);
+          formData.append("title", title);
+          formData.append("text", text);
+          formData.append("create_review", "true");
+
+          const response = await fetch(
+            `${API_BASE}/api/enhanced-reviews/voice-input`,
+            {
+              method: "POST",
+              body: formData,
+              mode: "cors",
+            }
+          );
+
+          if (!response.ok) {
+            const errorData = await response.json();
+            throw new Error(
+              `HTTP ${response.status}: ${
+                errorData.error || response.statusText
+              }`
+            );
+          }
+
+          const data = await response.json();
+
+          let successHtml = `
+                     <div class="success">
+                         <h3>📝 Text Review Added Successfully!</h3>
+                         <div style="background: #e8f5e8; padding: 15px; border-radius: 8px; margin: 10px 0;">
+                 `;
+
+          if (data.data && data.data.review_created) {
+            successHtml += `
+                         <p><strong>📝 Review ID:</strong> ${
+                           data.data.review_id || "N/A"
+                         }</p>
+                         <p><strong>⭐ Rating:</strong> ${
+                           data.data.review?.rating || rating
+                         }/5</p>
+                         <p><strong>📋 Title:</strong> ${
+                           data.data.review?.title || title
+                         }</p>
+                         <p><strong>💬 Text:</strong> ${
+                           data.data.review?.text || text
+                         }</p>
+                         <p><strong>🌐 Language:</strong> ${
+                           data.data.review?.language || language
+                         }</p>
+                     `;
+          } else {
+            successHtml += `
+                         <p><strong>📝 Review Text:</strong> ${
+                           data.data?.transcription || text
+                         }</p>
+                         <p><strong>🌐 Language:</strong> ${
+                           data.data?.detected_language || language
+                         }</p>
+                     `;
+          }
+
+          successHtml += `
+                         </div>
+                         <p style="color: #666; font-size: 0.9em;">
+                             The review has been added to the dataset and will appear in search results immediately.
+                         </p>
+                     </div>
+                 `;
+
+          showResult(successHtml, "success");
+
+          // Clear the form
+          document.getElementById("voiceTitle").value = "";
+          document.getElementById("voiceText").value = "";
+          document.getElementById("voiceRating").value = "5";
+        } catch (error) {
+          showResult(`Failed to add text review: ${error.message}`, "error");
+        }
+      }
+
+      // Load categories function
+      async function loadCategories() {
+        if (!selectedProduct) {
+          showResult("Please select a product first.", "error");
+          return;
+        }
+
+        showLoading();
+        try {
+          const response = await fetch(
+            `${API_BASE}/api/categories/product/${selectedProduct.id}/categories`,
+            {
+              method: "GET",
+              headers: { "Content-Type": "application/json" },
+              mode: "cors",
+            }
+          );
+
+          if (!response.ok) {
+            throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+          }
+
+          const data = await response.json();
+
+          if (data.success && data.data.categories) {
+            displayCategories(data.data);
+            showResult(
+              `Categories loaded successfully for ${data.data.product_name}`,
+              "success"
+            );
+          } else {
+            showResult("No categories found for this product.", "info");
+          }
+        } catch (error) {
+          showResult(`Failed to load categories: ${error.message}`, "error");
+        }
+      }
+
+      // Display categories function
+      async function displayCategories(data) {
+        const categoryGrid = document.getElementById("categoryGrid");
+        categoryGrid.innerHTML = "";
+
+        if (!data.categories || Object.keys(data.categories).length === 0) {
+          categoryGrid.innerHTML = `<div class="info">No categories found for this product.</div>`;
+          document
+            .getElementById("categoriesDisplay")
+            .classList.remove("hidden");
+          return;
+        }
+
+        // Get all reviews to calculate accurate counts
+        let allReviews = [];
+        try {
+          const allReviewsResponse = await fetch(
+            `${API_BASE}/api/reviews/product/${selectedProduct.id}`,
+            {
+              method: "GET",
+              headers: { "Content-Type": "application/json" },
+              mode: "cors",
+            }
+          );
+
+          if (allReviewsResponse.ok) {
+            const allReviewsData = await allReviewsResponse.json();
+            allReviews = allReviewsData.success ? allReviewsData.data : [];
+          }
+        } catch (error) {
+          console.error("Error fetching reviews for category counts:", error);
+        }
+
+        Object.entries(data.categories).forEach(([category, stats]) => {
+          const categoryCard = document.createElement("div");
+          categoryCard.className = "category-card";
+          categoryCard.onclick = () => selectCategory(category);
+
+          // Calculate actual review counts for this category
+          const categoryKeywords = getCategoryKeywords(category);
+          const categoryReviews = allReviews.filter((review) => {
+            const reviewText = (review.text || "").toLowerCase();
+            const reviewTitle = (review.title || "").toLowerCase();
+            return categoryKeywords.some(
+              (keyword) =>
+                reviewText.includes(keyword.toLowerCase()) ||
+                reviewTitle.includes(keyword.toLowerCase())
+            );
+          });
+
+          const actualTotal = categoryReviews.length;
+          const positive = categoryReviews.filter((r) => r.rating >= 4).length;
+          const negative = categoryReviews.filter((r) => r.rating <= 2).length;
+          const neutral = actualTotal - positive - negative;
+
+          const positivePercentage =
+            actualTotal > 0 ? Math.round((positive / actualTotal) * 100) : 0;
+          const negativePercentage =
+            actualTotal > 0 ? Math.round((negative / actualTotal) * 100) : 0;
+          const neutralPercentage =
+            actualTotal > 0 ? Math.round((neutral / actualTotal) * 100) : 0;
+
+          categoryCard.innerHTML = `
+                     <div style="text-align: center;">
+                         <h4>📊 ${category}</h4>
+                         <p style="color: #666; font-size: 0.9em; margin: 5px 0;">${
+                           stats.description ||
+                           "Product reviews categorized by theme"
+                         }</p>
+                         <div style="font-size: 2em; margin: 10px 0;">${actualTotal}</div>
+                         <div style="color: #666; font-size: 0.8em;">Total Reviews</div>
+                         <div class="category-stats" style="margin: 15px 0;">
+                             <div style="display: flex; justify-content: space-between; margin: 5px 0;">
+                                 <span class="positive">😊 ${positive} (${positivePercentage}%)</span>
+                                 <span class="neutral">😐 ${neutral} (${neutralPercentage}%)</span>
+                                 <span class="negative">😞 ${negative} (${negativePercentage}%)</span>
+                             </div>
+                         </div>
+                         <div style="background: #f0f0f0; height: 8px; border-radius: 4px; margin: 10px 0; overflow: hidden;">
+                             <div style="background: #28a745; height: 100%; width: ${positivePercentage}%; float: left;"></div>
+                             <div style="background: #ffc107; height: 100%; width: ${neutralPercentage}%; float: left;"></div>
+                             <div style="background: #dc3545; height: 100%; width: ${negativePercentage}%; float: left;"></div>
+                         </div>
+                     </div>
+                 `;
+
+          categoryGrid.appendChild(categoryCard);
+        });
+
+        document.getElementById("categoriesDisplay").classList.remove("hidden");
+      }
+
+      // Select category function
+      async function selectCategory(category) {
+        // Remove previous selection
+        document.querySelectorAll(".category-card").forEach((card) => {
+          card.classList.remove("selected");
+        });
+
+        // Add selection to clicked card
+        event.target.closest(".category-card").classList.add("selected");
+
+        // Show category reviews
+        await loadCategoryReviews(category);
+      }
+
+      // Load reviews for selected category
+      async function loadCategoryReviews(category) {
+        if (!selectedProduct) {
+          showResult("Please select a product first.", "error");
+          return;
+        }
+
+        showLoading();
+        try {
+          // Get all reviews for the product first
+          const allReviewsResponse = await fetch(
+            `${API_BASE}/api/reviews/product/${selectedProduct.id}`,
+            {
+              method: "GET",
+              headers: { "Content-Type": "application/json" },
+              mode: "cors",
+            }
+          );
+
+          if (!allReviewsResponse.ok) {
+            throw new Error(
+              `Failed to fetch reviews: ${allReviewsResponse.statusText}`
+            );
+          }
+
+          const allReviewsData = await allReviewsResponse.json();
+          const allReviews = allReviewsData.success ? allReviewsData.data : [];
+
+          // Filter reviews based on category keywords
+          const categoryKeywords = getCategoryKeywords(category);
+          const matchingReviews = allReviews.filter((review) => {
+            const reviewText = (review.text || "").toLowerCase();
+            const reviewTitle = (review.title || "").toLowerCase();
+
+            // Check if any category keyword appears in the review
+            return categoryKeywords.some(
+              (keyword) =>
+                reviewText.includes(keyword.toLowerCase()) ||
+                reviewTitle.includes(keyword.toLowerCase())
+            );
+          });
+
+          if (matchingReviews.length > 0) {
+            // Hide categories display and show reviews
+            document
+              .getElementById("categoriesDisplay")
+              .classList.add("hidden");
+            document
+              .getElementById("categoryReviewsDisplay")
+              .classList.remove("hidden");
+
+            displayCategoryReviews(matchingReviews, category);
+            showResult(
+              `Found ${matchingReviews.length} reviews in ${category} category`,
+              "success"
+            );
+          } else {
+            showResult(`No reviews found in ${category} category`, "info");
+          }
+        } catch (error) {
+          showResult(
+            `Failed to load category reviews: ${error.message}`,
+            "error"
+          );
+        }
+      }
+
+      // Get keywords for each category
+      function getCategoryKeywords(category) {
+        const categoryKeywords = {
+          Quality: [
+            "quality",
+            "good",
+            "bad",
+            "excellent",
+            "poor",
+            "durable",
+            "sturdy",
+            "flimsy",
+            "well made",
+            "cheaply made",
+            "material",
+            "build",
+            "construction",
+          ],
+          Price: [
+            "price",
+            "cost",
+            "expensive",
+            "cheap",
+            "affordable",
+            "value",
+            "worth",
+            "budget",
+            "money",
+            "costly",
+            "inexpensive",
+            "overpriced",
+            "bargain",
+          ],
+          Performance: [
+            "performance",
+            "speed",
+            "fast",
+            "slow",
+            "efficient",
+            "effective",
+            "works",
+            "function",
+            "operate",
+            "powerful",
+            "weak",
+            "reliable",
+          ],
+          Comfort: [
+            "comfort",
+            "comfortable",
+            "uncomfortable",
+            "soft",
+            "hard",
+            "cushion",
+            "support",
+            "ergonomic",
+            "pain",
+            "hurt",
+            "relaxing",
+          ],
+          Design: [
+            "design",
+            "look",
+            "appearance",
+            "style",
+            "beautiful",
+            "ugly",
+            "attractive",
+            "color",
+            "shape",
+            "size",
+            "compact",
+            "bulky",
+          ],
+          Delivery: [
+            "delivery",
+            "shipping",
+            "fast",
+            "slow",
+            "quick",
+            "delayed",
+            "on time",
+            "packaging",
+            "arrived",
+            "shipped",
+            "received",
+          ],
+          "Customer Service": [
+            "service",
+            "support",
+            "help",
+            "customer",
+            "staff",
+            "friendly",
+            "rude",
+            "response",
+            "complaint",
+            "issue",
+            "problem",
+          ],
+          Durability: [
+            "durable",
+            "last",
+            "long lasting",
+            "break",
+            "broken",
+            "damage",
+            "wear",
+            "tear",
+            "sturdy",
+            "fragile",
+            "strong",
+            "weak",
+          ],
+          "Ease of Use": [
+            "easy",
+            "difficult",
+            "simple",
+            "complicated",
+            "user friendly",
+            "hard to use",
+            "convenient",
+            "inconvenient",
+            "setup",
+            "install",
+          ],
+          Features: [
+            "feature",
+            "function",
+            "option",
+            "capability",
+            "specification",
+            "spec",
+            "include",
+            "missing",
+            "additional",
+            "extra",
+          ],
+        };
+
+        return categoryKeywords[category] || [category.toLowerCase()];
+      }
+
+      // Display category reviews
+      function displayCategoryReviews(reviews, category) {
+        const categoryReviewsList = document.getElementById(
+          "categoryReviewsList"
+        );
+
+        let resultHtml = `<div class="success"><strong>📊 Reviews in ${category} Category (${reviews.length} reviews):</strong><br><br></div>`;
+
+        if (reviews.length === 0) {
+          resultHtml += `<div class="info">No reviews found in this category.</div>`;
+          categoryReviewsList.innerHTML = resultHtml;
+          return;
+        }
+
+        reviews.forEach((review, index) => {
+          // Determine sentiment from AI analysis or infer from rating
+          let sentiment = review.ai_sentiment || review.sentiment;
+          if (!sentiment) {
+            if (review.rating >= 4) sentiment = "positive";
+            else if (review.rating <= 2) sentiment = "negative";
+            else sentiment = "neutral";
+          }
+
+          const sentimentClass =
+            sentiment === "positive"
+              ? "sentiment-positive"
+              : sentiment === "negative"
+              ? "sentiment-negative"
+              : "sentiment-neutral";
+          const sentimentIcon =
+            sentiment === "positive"
+              ? "😊"
+              : sentiment === "negative"
+              ? "😞"
+              : "😐";
+
+          // Clean up review text
+          let cleanText = review.text;
+          if (cleanText && cleanText.includes("```json")) {
+            try {
+              const jsonMatch = cleanText.match(/```json\s*(\{.*?\})\s*```/s);
+              if (jsonMatch) {
+                const jsonData = JSON.parse(jsonMatch[1]);
+                cleanText = jsonData.text || cleanText;
+              }
+            } catch (e) {
+              // If JSON parsing fails, use original text
+            }
+          }
+
+          resultHtml += `
+                     <div class="review-item" style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin: 10px 0; background: white;">
+                         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                             <strong>📝 Review ${index + 1}</strong>
+                             <div style="display: flex; align-items: center; gap: 10px;">
+                                 <span class="review-rating" style="color: #ffc107; font-size: 1.2em;">${"★".repeat(
+                                   review.rating
+                                 )}${"☆".repeat(5 - review.rating)}</span>
+                                 <span class="review-sentiment ${sentimentClass}" style="padding: 4px 8px; border-radius: 12px; font-size: 0.9em;">${sentimentIcon} ${sentiment}</span>
+                             </div>
+                         </div>
+                         <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; margin: 10px 0;">
+                             <p><strong>💬 Review Text:</strong><br>${cleanText}</p>
+                         </div>
+                         ${
+                           review.title && !review.title.includes("```json")
+                             ? `<p><strong>📋 Title:</strong> ${review.title}</p>`
+                             : ""
+                         }
+                         <div style="display: flex; gap: 15px; margin-top: 10px; font-size: 0.9em; color: #666;">
+                             <span><strong>🌐 Language:</strong> ${
+                               review.language || "en"
+                             }</span>
+                             <span><strong>⭐ Rating:</strong> ${
+                               review.rating
+                             }/5</span>
+                             <span><strong>📅 Date:</strong> ${new Date(
+                               review.review_date || review.created_at
+                             ).toLocaleDateString()}</span>
+                             ${
+                               review.ai_processed
+                                 ? '<span style="color: #28a745;"><strong>🤖 AI Processed</strong></span>'
+                                 : ""
+                             }
+                         </div>
+                     </div>
+                 `;
+        });
+
+        categoryReviewsList.innerHTML = resultHtml;
+      }
+
+      // Go back to categories
+      function goBackToCategories() {
+        document
+          .getElementById("categoryReviewsDisplay")
+          .classList.add("hidden");
+        document.getElementById("categoriesDisplay").classList.remove("hidden");
+      }
+
+      // Load analytics function
+      async function loadAnalytics() {
+        if (!selectedProduct) {
+          showResult("Please select a product first.", "error");
+          return;
+        }
+
+        showLoading();
+        try {
+          const response = await fetch(
+            `${API_BASE}/api/reviews/product/${selectedProduct.id}`,
+            {
+              method: "GET",
+              headers: { "Content-Type": "application/json" },
+              mode: "cors",
+            }
+          );
+
+          if (!response.ok) {
+            throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+          }
+
+          const data = await response.json();
+
+          if (data.success && data.data) {
+            const reviews = data.data;
+            const totalReviews = reviews.length;
+            const avgRating =
+              reviews.reduce((sum, review) => sum + review.rating, 0) /
+              totalReviews;
+            const positiveReviews = reviews.filter((r) => r.rating >= 4).length;
+            const negativeReviews = reviews.filter((r) => r.rating <= 2).length;
+            const neutralReviews =
+              totalReviews - positiveReviews - negativeReviews;
+
+            let analyticsHtml = `
+                        <div class="success">
+                            <h3>📈 Analytics for ${selectedProduct.name}</h3>
+                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0;">
+                                <div style="background: #e8f5e8; padding: 15px; border-radius: 8px; text-align: center;">
+                                    <h4>📝 Total Reviews</h4>
+                                    <div style="font-size: 2em; color: #28a745;">${totalReviews}</div>
+                                </div>
+                                <div style="background: #d4edda; padding: 15px; border-radius: 8px; text-align: center;">
+                                    <h4>⭐ Average Rating</h4>
+                                    <div style="font-size: 1.5em; color: #28a745;">${avgRating.toFixed(
+                                      1
+                                    )}/5</div>
+                                </div>
+                                <div style="background: #d1ecf1; padding: 15px; border-radius: 8px; text-align: center;">
+                                    <h4>😊 Positive</h4>
+                                    <div style="font-size: 1.5em; color: #17a2b8;">${positiveReviews} (${Math.round(
+              (positiveReviews / totalReviews) * 100
+            )}%)</div>
+                                </div>
+                                <div style="background: #f8d7da; padding: 15px; border-radius: 8px; text-align: center;">
+                                    <h4>😞 Negative</h4>
+                                    <div style="font-size: 1.5em; color: #dc3545;">${negativeReviews} (${Math.round(
+              (negativeReviews / totalReviews) * 100
+            )}%)</div>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+
+            document.getElementById("analyticsDisplay").innerHTML =
+              analyticsHtml;
+            showResult("Analytics loaded successfully", "success");
+          } else {
+            showResult("No analytics data available", "info");
+          }
+        } catch (error) {
+          showResult(`Failed to load analytics: ${error.message}`, "error");
+        }
+      }
+
+      // Utility functions
+      function showResult(message, type) {
+        const resultDiv = document.createElement("div");
+        resultDiv.className = `result ${type}`;
+        resultDiv.innerHTML = message;
+
+        // Find the appropriate container based on active tab
+        const activeTab = document.querySelector(".tab-content.active");
+        let container = activeTab.querySelector(".card");
+        if (!container) container = activeTab;
+
+        // Remove existing results
+        const existingResults = container.querySelectorAll(".result");
+        existingResults.forEach((result) => result.remove());
+
+        container.appendChild(resultDiv);
+      }
+
+      function showLoading() {
+        showResult('<div class="loading">⏳ Loading...</div>', "info");
+      }
+
+      // Refresh categories function
+      function refreshCategories() {
+        if (selectedProduct) {
+          loadCategories();
+        } else {
+          showResult("Please select a product first.", "error");
+        }
+      }
+
+      // Voice recording functions
+      let recognition = null;
+      let isRecording = false;
+
+      // Initialize Web Speech API
+      function initializeSpeechRecognition() {
+        if ("webkitSpeechRecognition" in window) {
+          recognition = new webkitSpeechRecognition();
+        } else if ("SpeechRecognition" in window) {
+          recognition = new SpeechRecognition();
+        } else {
+          console.warn("Speech recognition not supported in this browser");
+          return false;
+        }
+
+        recognition.continuous = true;
+        recognition.interimResults = true;
+
+        // Get language from voice language selector, default to English
+        const voiceLanguageElement = document.getElementById("voiceLanguage");
+        const selectedLanguage = voiceLanguageElement
+          ? voiceLanguageElement.value
+          : "en";
+        recognition.lang = getLanguageCode(selectedLanguage);
+
+        recognition.onstart = () => {
+          console.log("Speech recognition started");
+          document.getElementById("recordingStatus").textContent =
+            "Listening...";
+        };
+
+        recognition.onresult = (event) => {
+          let finalTranscript = "";
+          let interimTranscript = "";
+
+          for (let i = event.resultIndex; i < event.results.length; i++) {
+            const transcript = event.results[i][0].transcript;
+            if (event.results[i].isFinal) {
+              finalTranscript += transcript;
+            } else {
+              interimTranscript += transcript;
+            }
+          }
+
+          // Update the transcription text in real-time
+          const transcriptionText =
+            document.getElementById("transcriptionText");
+          if (finalTranscript) {
+            transcriptionText.textContent = finalTranscript;
+            // Auto-fill the voice text field
+            document.getElementById("voiceText").value = finalTranscript;
+            showResult(
+              "✅ Speech recognized! Review the text below.",
+              "success"
+            );
+          } else if (interimTranscript) {
+            transcriptionText.textContent = interimTranscript + "...";
+          }
+        };
+
+        recognition.onerror = (event) => {
+          console.error("Speech recognition error:", event.error);
+
+          // Handle different error types
+          if (event.error === "not-allowed") {
+            showResult(
+              "❌ Microphone access denied. Please allow microphone access and try again.",
+              "error"
+            );
+          } else if (event.error === "no-speech") {
+            showResult(
+              "🎤 No speech detected. Please try speaking louder or closer to the microphone.",
+              "warning"
+            );
+          } else if (event.error === "audio-capture") {
+            showResult(
+              "❌ No microphone found. Please check your microphone connection.",
+              "error"
+            );
+          } else if (event.error === "network") {
+            showResult(
+              "❌ Network error. Please check your internet connection.",
+              "error"
+            );
+          } else {
+            showResult(`❌ Speech recognition error: ${event.error}`, "error");
+          }
+
+          stopRecording();
+        };
+
+        recognition.onend = () => {
+          console.log("Speech recognition ended");
+          if (isRecording) {
+            // If we're still supposed to be recording, restart recognition
+            console.log("🔄 Restarting speech recognition...");
+            setTimeout(() => {
+              if (isRecording) {
+                try {
+                  recognition.start();
+                } catch (error) {
+                  console.error("Failed to restart recognition:", error);
+                  stopRecording();
+                }
+              }
+            }, 100);
+          }
+        };
+
+        return true;
+      }
+
+      async function startRecording() {
+        console.log("🎤 Starting voice recording...");
+
+        try {
+          const stream = await navigator.mediaDevices.getUserMedia({
+            audio: true,
+          });
+          mediaRecorder = new MediaRecorder(stream);
+          audioChunks = [];
+
+          mediaRecorder.ondataavailable = (event) => {
+            audioChunks.push(event.data);
+          };
+
+          mediaRecorder.onstop = () => {
+            recordedBlob = new Blob(audioChunks, { type: "audio/wav" });
+            const audioUrl = URL.createObjectURL(recordedBlob);
+            document.getElementById("recordedAudio").src = audioUrl;
+            document.getElementById("audioPreview").style.display = "block";
+
+            // Auto-transcribe the recorded audio
+            transcribeAudio(recordedBlob);
+
+            // Update recording status
+            document.getElementById("recordingStatus").textContent =
+              "Audio recorded successfully!";
+          };
+
+          mediaRecorder.start();
+          document.getElementById("recordBtn").style.display = "none";
+          document.getElementById("stopBtn").style.display = "inline-block";
+          document.getElementById("recordingStatus").textContent =
+            "Recording...";
+          showResult("🎤 Recording... Speak your review now!", "info");
+        } catch (error) {
+          showResult(`Error starting recording: ${error.message}`, "error");
+        }
+      }
+
+      function stopRecording() {
+        // Stop MediaRecorder if active
+        if (mediaRecorder && mediaRecorder.state === "recording") {
+          mediaRecorder.stop();
+          mediaRecorder.stream.getTracks().forEach((track) => track.stop());
+          document.getElementById("recordBtn").style.display = "inline-block";
+          document.getElementById("stopBtn").style.display = "none";
+          document.getElementById("recordingStatus").textContent =
+            "Recording stopped";
+        }
+      }
+
+      async function transcribeAudio(audioBlob) {
+        try {
+          showResult("🎤 Transcribing audio...", "info");
+
+          const formData = new FormData();
+          formData.append("audio", audioBlob, "recording.wav");
+          formData.append(
+            "language",
+            document.getElementById("voiceLanguage").value
+          );
+
+          const response = await fetch(
+            `${API_BASE}/api/enhanced-reviews/transcribe`,
+            {
+              method: "POST",
+              body: formData,
+              mode: "cors",
+            }
+          );
+
+          if (!response.ok) {
+            const errorData = await response.json().catch(() => ({}));
+            throw new Error(
+              `Transcription failed: ${errorData.error || response.statusText}`
+            );
+          }
+
+          const data = await response.json();
+
+          if (data.success) {
+            const transcription = data.data.transcription || "";
+            document.getElementById("transcriptionText").textContent =
+              transcription || "Please type your review manually.";
+            document.getElementById("transcriptionPreview").style.display =
+              "block";
+
+            // Auto-fill the voice text field with transcription if available
+            if (transcription) {
+              document.getElementById("voiceText").value = transcription;
+            }
+
+            // Show detected language
+            const detectedLang =
+              data.data.detected_language ||
+              document.getElementById("voiceLanguage").value;
+
+            if (transcription) {
+              showResult(
+                `✅ Transcription completed! Detected language: ${getLanguageName(
+                  detectedLang
+                )}. Review the text below.`,
+                "success"
+              );
+            } else {
+              showResult(
+                `🎤 Audio recorded! Please type your review manually. Detected language: ${getLanguageName(
+                  detectedLang
+                )}.`,
+                "info"
+              );
+            }
+          } else {
+            throw new Error(data.error || "Transcription failed");
+          }
+        } catch (error) {
+          console.warn(
+            "Server transcription failed, trying client-side fallback:",
+            error
+          );
+
+          // Try client-side Web Speech API as fallback
+          if (recognition && "webkitSpeechRecognition" in window) {
+            showResult(
+              "🎤 Server transcription failed, trying client-side speech recognition...",
+              "warning"
+            );
+            await tryClientSideTranscription();
+          } else {
+            showResult(
+              `Transcription failed: ${error.message}. You can still type your review manually.`,
+              "error"
+            );
+            // Show the transcription preview even if transcription failed
+            document.getElementById("transcriptionPreview").style.display =
+              "block";
+            document.getElementById("transcriptionText").textContent =
+              "Transcription failed. Please type your review manually.";
+          }
+        }
+      }
+
+      // Client-side transcription fallback using Web Speech API
+      async function tryClientSideTranscription() {
+        return new Promise((resolve) => {
+          if (!recognition) {
+            showResult(
+              "Client-side transcription not available. Please type your review manually.",
+              "error"
+            );
+            resolve();
+            return;
+          }
+
+          let finalTranscript = "";
+          let timeoutId;
+
+          const onResult = (event) => {
+            for (let i = event.resultIndex; i < event.results.length; i++) {
+              if (event.results[i].isFinal) {
+                finalTranscript += event.results[i][0].transcript;
+              }
+            }
+          };
+
+          const onEnd = () => {
+            recognition.removeEventListener("result", onResult);
+            recognition.removeEventListener("end", onEnd);
+            clearTimeout(timeoutId);
+
+            if (finalTranscript.trim()) {
+              document.getElementById("transcriptionText").textContent =
+                finalTranscript;
+              document.getElementById("transcriptionPreview").style.display =
+                "block";
+              document.getElementById("voiceText").value = finalTranscript;
+              showResult(
+                "✅ Client-side transcription completed! Review the text below.",
+                "success"
+              );
+            } else {
+              showResult(
+                "No speech detected. Please type your review manually.",
+                "warning"
+              );
+              document.getElementById("transcriptionText").textContent =
+                "No speech detected. Please type your review manually.";
+              document.getElementById("transcriptionPreview").style.display =
+                "block";
+            }
+            resolve();
+          };
+
+          recognition.addEventListener("result", onResult);
+          recognition.addEventListener("end", onEnd);
+
+          // Set a timeout to avoid waiting too long
+          timeoutId = setTimeout(() => {
+            recognition.stop();
+            onEnd();
+          }, 10000); // 10 second timeout
+
+          try {
+            recognition.start();
+          } catch (error) {
+            console.error("Failed to start client-side recognition:", error);
+            showResult(
+              "Client-side transcription failed. Please type your review manually.",
+              "error"
+            );
+            resolve();
+          }
+        });
+      }
+
+      function useTranscription() {
+        const transcription =
+          document.getElementById("transcriptionText").textContent;
+        document.getElementById("voiceText").value = transcription;
+        showResult("✅ Transcription added to review text!", "success");
+      }
+
+      function editTranscription() {
+        const currentText =
+          document.getElementById("transcriptionText").textContent;
+        const newText = prompt("Edit the transcription:", currentText);
+        if (newText !== null) {
+          document.getElementById("transcriptionText").textContent = newText;
+          document.getElementById("voiceText").value = newText;
+          showResult("✅ Transcription updated!", "success");
+        }
+      }
+
+      function retryTranscription() {
+        if (recordedBlob) {
+          showResult("🔄 Retrying transcription...", "info");
+          transcribeAudio(recordedBlob);
+        } else {
+          showResult(
+            "No recorded audio available. Please record again.",
+            "error"
+          );
+        }
+      }
+
+      function handleFileUpload() {
+        const file = document.getElementById("audioFile").files[0];
+        if (file) {
+          const audioUrl = URL.createObjectURL(file);
+          document.getElementById("recordedAudio").src = audioUrl;
+          document.getElementById("audioPreview").style.display = "block";
+
+          // Transcribe the uploaded file
+          transcribeAudio(file);
+        }
+      }
+
+      // All Reviews functionality
+      async function loadAllReviews() {
+        if (!selectedProduct) {
+          showResult("Please select a product first.", "error");
+          return;
+        }
+
+        showLoading();
+        try {
+          const response = await fetch(
+            `${API_BASE}/api/reviews/product/${selectedProduct.id}`,
+            {
+              method: "GET",
+              headers: { "Content-Type": "application/json" },
+              mode: "cors",
+            }
+          );
+
+          if (!response.ok) {
+            throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+          }
+
+          const data = await response.json();
+
+          if (data.success && data.data) {
+            const allReviews = data.data;
+
+            // Apply filters
+            const ratingFilter = document.getElementById(
+              "allReviewsRatingFilter"
+            ).value;
+            const languageFilter = document.getElementById(
+              "allReviewsLanguageFilter"
+            ).value;
+
+            let filteredReviews = allReviews;
+
+            if (ratingFilter) {
+              filteredReviews = filteredReviews.filter(
+                (review) => review.rating == ratingFilter
+              );
+            }
+
+            if (languageFilter) {
+              filteredReviews = filteredReviews.filter(
+                (review) => review.language === languageFilter
+              );
+            }
+
+            displayAllReviews(filteredReviews, allReviews.length);
+            showResult(
+              `Loaded ${filteredReviews.length} reviews (${allReviews.length} total)`,
+              "success"
+            );
+          } else {
+            showResult("No reviews found for this product.", "info");
+          }
+        } catch (error) {
+          showResult(`Failed to load reviews: ${error.message}`, "error");
+        }
+      }
+
+      function displayAllReviews(reviews, totalCount) {
+        const allReviewsDisplay = document.getElementById("allReviewsDisplay");
+
+        let resultHtml = `
+          <div class="success">
+            <h4>📝 All Reviews for ${selectedProduct.name}</h4>
+            <p>Showing ${reviews.length} of ${totalCount} reviews</p>
+          </div>
+        `;
+
+        if (reviews.length === 0) {
+          resultHtml += `<div class="info">No reviews found matching the selected filters.</div>`;
+          allReviewsDisplay.innerHTML = resultHtml;
+          return;
+        }
+
+        // Sort reviews by date (newest first)
+        reviews.sort(
+          (a, b) =>
+            new Date(b.created_at || b.review_date) -
+            new Date(a.created_at || a.review_date)
+        );
+
+        reviews.forEach((review, index) => {
+          // Determine sentiment from AI analysis or infer from rating
+          let sentiment = review.ai_sentiment || review.sentiment;
+          if (!sentiment) {
+            if (review.rating >= 4) sentiment = "positive";
+            else if (review.rating <= 2) sentiment = "negative";
+            else sentiment = "neutral";
+          }
+
+          const sentimentClass =
+            sentiment === "positive"
+              ? "sentiment-positive"
+              : sentiment === "negative"
+              ? "sentiment-negative"
+              : "sentiment-neutral";
+          const sentimentIcon =
+            sentiment === "positive"
+              ? "😊"
+              : sentiment === "negative"
+              ? "😞"
+              : "😐";
+
+          // Clean up review text
+          let cleanText = review.text;
+          if (cleanText && cleanText.includes("```json")) {
+            try {
+              const jsonMatch = cleanText.match(/```json\s*(\{.*?\})\s*```/s);
+              if (jsonMatch) {
+                const jsonData = JSON.parse(jsonMatch[1]);
+                cleanText = jsonData.text || cleanText;
+              }
+            } catch (e) {
+              // If JSON parsing fails, use original text
+            }
+          }
+
+          resultHtml += `
+            <div class="review-item" style="border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin: 10px 0; background: white;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                <strong>📝 Review ${index + 1}</strong>
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <span class="review-rating" style="color: #ffc107; font-size: 1.2em;">${"★".repeat(
+                    review.rating
+                  )}${"☆".repeat(5 - review.rating)}</span>
+                  <span class="review-sentiment ${sentimentClass}" style="padding: 4px 8px; border-radius: 12px; font-size: 0.9em;">${sentimentIcon} ${sentiment}</span>
+                </div>
+              </div>
+              <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; margin: 10px 0;">
+                <p><strong>💬 Review Text:</strong><br>${cleanText}</p>
+              </div>
+              ${
+                review.title && !review.title.includes("```json")
+                  ? `<p><strong>📋 Title:</strong> ${review.title}</p>`
+                  : ""
+              }
+              <div style="display: flex; gap: 15px; margin-top: 10px; font-size: 0.9em; color: #666;">
+                <span><strong>🌐 Language:</strong> ${getLanguageName(
+                  review.language || "en"
+                )}</span>
+                <span><strong>⭐ Rating:</strong> ${review.rating}/5</span>
+                <span><strong>📅 Date:</strong> ${new Date(
+                  review.review_date || review.created_at
+                ).toLocaleDateString()}</span>
+                <span><strong>👤 User:</strong> ${
+                  review.user_name || "Anonymous"
+                }</span>
+                ${
+                  review.verified_purchase
+                    ? '<span style="color: #28a745;"><strong>✅ Verified Purchase</strong></span>'
+                    : ""
+                }
+                ${
+                  review.ai_processed
+                    ? '<span style="color: #28a745;"><strong>🤖 AI Processed</strong></span>'
+                    : ""
+                }
+              </div>
+            </div>
+          `;
+        });
+
+        allReviewsDisplay.innerHTML = resultHtml;
+      }
+
+      function refreshAllReviews() {
+        if (selectedProduct) {
+          loadAllReviews();
+        } else {
+          showResult("Please select a product first.", "error");
+        }
+      }
+
+      // Helper function to get language codes for speech recognition
+      function getLanguageCode(language) {
+        const languageMap = {
+          en: "en-US",
+          hi: "hi-IN",
+          bn: "bn-IN",
+          ta: "ta-IN",
+          te: "te-IN",
+          ml: "ml-IN",
+          kn: "kn-IN",
+          gu: "gu-IN",
+          mr: "mr-IN",
+          pa: "pa-IN",
+        };
+        return languageMap[language] || "en-US";
+      }
+
+      // Update speech recognition language when user changes language selector
+      function updateSpeechLanguage() {
+        if (recognition) {
+          const voiceLanguageElement = document.getElementById("voiceLanguage");
+          const selectedLanguage = voiceLanguageElement
+            ? voiceLanguageElement.value
+            : "en";
+          recognition.lang = getLanguageCode(selectedLanguage);
+          console.log(
+            `🎤 Speech recognition language updated to: ${selectedLanguage}`
+          );
+        }
+      }
+
+      // Test voice features
+      function testVoiceFeatures() {
+        console.log("🔧 Testing voice features...");
+
+        let testResults = [];
+
+        // Test 1: Check Web Speech API support
+        if ("webkitSpeechRecognition" in window) {
+          testResults.push("✅ Web Speech API (webkit) supported");
+        } else if ("SpeechRecognition" in window) {
+          testResults.push("✅ Web Speech API (standard) supported");
+        } else {
+          testResults.push("❌ Web Speech API not supported");
+        }
+
+        // Test 2: Check MediaRecorder support
+        if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+          testResults.push("✅ MediaRecorder API supported");
+        } else {
+          testResults.push("❌ MediaRecorder API not supported");
+        }
+
+        // Test 3: Check microphone permissions
+        navigator.mediaDevices
+          .getUserMedia({ audio: true })
+          .then(() => {
+            testResults.push("✅ Microphone access granted");
+            showResult(
+              `Voice Test Results:\n${testResults.join("\n")}`,
+              "info"
+            );
+          })
+          .catch((error) => {
+            testResults.push(`❌ Microphone access denied: ${error.message}`);
+            showResult(
+              `Voice Test Results:\n${testResults.join("\n")}`,
+              "error"
+            );
+          });
+
+        // Test 4: Check recognition object
+        if (recognition) {
+          testResults.push("✅ Speech recognition object initialized");
+        } else {
+          testResults.push("❌ Speech recognition object not initialized");
+        }
+
+        console.log("Voice test results:", testResults);
+      }
+
+      // Initialize the application when the page loads
+      document.addEventListener("DOMContentLoaded", function () {
+        // Initialize speech recognition
+        const speechSupported = initializeSpeechRecognition();
+
+        if (speechSupported) {
+          console.log(
+            "🎤 Voice features initialized. Click the microphone button to start voice input."
+          );
+
+          // Add event listener to language selector
+          const voiceLanguageElement = document.getElementById("voiceLanguage");
+          if (voiceLanguageElement) {
+            voiceLanguageElement.addEventListener(
+              "change",
+              updateSpeechLanguage
+            );
+          }
+        } else {
+          console.log(
+            "🎤 Voice features not supported in this browser. Using fallback audio recording."
+          );
+        }
+      });
+    </script>
+  </body>
+</html>

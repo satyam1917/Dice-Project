@@ -1,0 +1,1988 @@
+2025-09-21T09:24:48.951Z [INFO]: 📁 Found reviews file: C:\Users\hemna\Downloads\reviews.json
+2025-09-21T09:24:48.955Z [INFO]: 🚀 Starting reviews data import process...
+2025-09-21T09:24:49.030Z [INFO]: ✅ JSON structure validation passed
+2025-09-21T09:24:49.031Z [INFO]:    - Products: 23
+2025-09-21T09:24:49.032Z [INFO]:    - Reviews: 14401
+2025-09-21T09:24:49.046Z [INFO]: ✅ Database connection established
+2025-09-21T09:24:49.047Z [INFO]: 📦 Processing 23 products...
+2025-09-21T09:24:49.333Z [INFO]: 📦 Processed products batch 1/1
+2025-09-21T09:24:49.437Z [INFO]: 📝 Processing 14401 reviews...
+2025-09-21T09:24:49.666Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:49.694Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:49.799Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:49.983Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:49.988Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.016Z [INFO]: 📝 Processed reviews batch 1/289
+2025-09-21T09:24:50.215Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.241Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:50.395Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.422Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.525Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:50.555Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.569Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.608Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.631Z [INFO]: 📝 Processed reviews batch 2/289
+2025-09-21T09:24:50.760Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.787Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.791Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.828Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.846Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.882Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.907Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.913Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.986Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:50.990Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:51.007Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:51.067Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:51.212Z [INFO]: 📝 Processed reviews batch 3/289
+2025-09-21T09:24:51.347Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:51.549Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:51.553Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:51.583Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:51.587Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:51.606Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:51.668Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:51.887Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:51.918Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:51.947Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:51.971Z [INFO]: 📝 Processed reviews batch 4/289
+2025-09-21T09:24:52.152Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:52.168Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.199Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.205Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.370Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.397Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.515Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.519Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.594Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.604Z [INFO]: 📝 Processed reviews batch 5/289
+2025-09-21T09:24:52.736Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.765Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.769Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.774Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.791Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.798Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.802Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.806Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.813Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.817Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:52.886Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:52.945Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:52.949Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:52.980Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:53.095Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:53.116Z [INFO]: 📝 Processed reviews batch 6/289
+2025-09-21T09:24:53.272Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:53.350Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:53.434Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:53.452Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:53.527Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:53.572Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:53.588Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:53.627Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:53.697Z [INFO]: 📝 Processed reviews batch 7/289
+2025-09-21T09:24:53.941Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:54.004Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:54.108Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:54.180Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:54.196Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:54.299Z [INFO]: 📝 Processed reviews batch 8/289
+2025-09-21T09:24:54.537Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:54.583Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:54.620Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:54.625Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:54.718Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:54.811Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:54.828Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:54.833Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:54.845Z [INFO]: 📝 Processed reviews batch 9/289
+2025-09-21T09:24:54.971Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:55.200Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:55.204Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:55.414Z [INFO]: 📝 Processed reviews batch 10/289
+2025-09-21T09:24:55.594Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:55.864Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:55.963Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:56.030Z [INFO]: 📝 Processed reviews batch 11/289
+2025-09-21T09:24:56.139Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:56.299Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:56.541Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:56.595Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:56.618Z [INFO]: 📝 Processed reviews batch 12/289
+2025-09-21T09:24:56.776Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:56.995Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:57.038Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:57.144Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:57.202Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:57.242Z [INFO]: 📝 Processed reviews batch 13/289
+2025-09-21T09:24:57.506Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:57.871Z [INFO]: 📝 Processed reviews batch 14/289
+2025-09-21T09:24:58.479Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:58.482Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:58.483Z [INFO]: 📝 Processed reviews batch 15/289
+2025-09-21T09:24:58.625Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:58.776Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:58.835Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:58.876Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:58.928Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:58.968Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:58.998Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.015Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.032Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.061Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.064Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.082Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.106Z [INFO]: 📝 Processed reviews batch 16/289
+2025-09-21T09:24:59.222Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:59.266Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.270Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.276Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.296Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.321Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.326Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:59.396Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.524Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.538Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.592Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:59.606Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:59.621Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.663Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.679Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:59.701Z [INFO]: 📝 Processed reviews batch 17/289
+2025-09-21T09:24:59.822Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.899Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:24:59.924Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:24:59.940Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:00.065Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:00.228Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:00.377Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:00.505Z [INFO]: 📝 Processed reviews batch 18/289
+2025-09-21T09:25:00.912Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:00.992Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:00.995Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:01.125Z [INFO]: 📝 Processed reviews batch 19/289
+2025-09-21T09:25:01.726Z [INFO]: 📝 Processed reviews batch 20/289
+2025-09-21T09:25:01.834Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:01.848Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:01.950Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:02.306Z [INFO]: 📝 Processed reviews batch 21/289
+2025-09-21T09:25:02.476Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:02.513Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:02.610Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:02.636Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:02.676Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:02.779Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:02.905Z [INFO]: 📝 Processed reviews batch 22/289
+2025-09-21T09:25:03.131Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:03.213Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:03.345Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:03.349Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:03.501Z [INFO]: 📝 Processed reviews batch 23/289
+2025-09-21T09:25:04.061Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:04.077Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:04.161Z [INFO]: 📝 Processed reviews batch 24/289
+2025-09-21T09:25:04.397Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:04.424Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:04.607Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:04.625Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:04.690Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:04.714Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:04.744Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:04.789Z [INFO]: 📝 Processed reviews batch 25/289
+2025-09-21T09:25:04.940Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:05.206Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:05.218Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:05.222Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:05.393Z [INFO]: 📝 Processed reviews batch 26/289
+2025-09-21T09:25:05.598Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:05.624Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:05.930Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:05.956Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:05.999Z [INFO]: 📝 Processed reviews batch 27/289
+2025-09-21T09:25:06.109Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:06.392Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:06.546Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:06.581Z [INFO]: 📝 Processed reviews batch 28/289
+2025-09-21T09:25:06.805Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:06.876Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:06.911Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:07.058Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:07.062Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:07.068Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:07.149Z [INFO]: 📝 Processed reviews batch 29/289
+2025-09-21T09:25:07.273Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:07.367Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:07.453Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:07.587Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:07.748Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:07.759Z [INFO]: 📝 Processed reviews batch 30/289
+2025-09-21T09:25:07.976Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:08.002Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:08.030Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:08.153Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:08.190Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:08.281Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:08.284Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:08.353Z [INFO]: 📝 Processed reviews batch 31/289
+2025-09-21T09:25:08.463Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:08.552Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:08.578Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:08.715Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:08.786Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:08.837Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:08.840Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:08.889Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:08.916Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:08.949Z [INFO]: 📝 Processed reviews batch 32/289
+2025-09-21T09:25:09.298Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:09.369Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:09.438Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:09.485Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:09.501Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:09.528Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:09.564Z [INFO]: 📝 Processed reviews batch 33/289
+2025-09-21T09:25:09.716Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:09.751Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:09.817Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:09.828Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:09.870Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:10.119Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:10.120Z [INFO]: 📝 Processed reviews batch 34/289
+2025-09-21T09:25:10.368Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:10.373Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:10.474Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:10.489Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:10.527Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:10.532Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:10.672Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:10.756Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:10.756Z [INFO]: 📝 Processed reviews batch 35/289
+2025-09-21T09:25:11.101Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:11.184Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:11.253Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:11.335Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:11.371Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:11.372Z [INFO]: 📝 Processed reviews batch 36/289
+2025-09-21T09:25:11.493Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:11.601Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:11.674Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:11.688Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:11.704Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:11.708Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:11.713Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:11.762Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:11.918Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:11.954Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:11.972Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:11.998Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:12.034Z [INFO]: 📝 Processed reviews batch 37/289
+2025-09-21T09:25:12.154Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:12.181Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:12.206Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:12.212Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:12.261Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:12.287Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:12.303Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:12.307Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:12.312Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:12.326Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:12.352Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:12.619Z [INFO]: 📝 Processed reviews batch 38/289
+2025-09-21T09:25:12.789Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:13.075Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:13.221Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:13.255Z [INFO]: 📝 Processed reviews batch 39/289
+2025-09-21T09:25:13.447Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:13.584Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:13.587Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:13.725Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:13.741Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:13.747Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:13.764Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:13.788Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:13.817Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:13.818Z [INFO]: 📝 Processed reviews batch 40/289
+2025-09-21T09:25:13.965Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:13.981Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:14.044Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:14.059Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:14.407Z [INFO]: 📝 Processed reviews batch 41/289
+2025-09-21T09:25:14.664Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:15.037Z [INFO]: 📝 Processed reviews batch 42/289
+2025-09-21T09:25:15.250Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:15.257Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:15.271Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:15.330Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:15.333Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:15.414Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:15.503Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:15.518Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:15.533Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:15.636Z [INFO]: 📝 Processed reviews batch 43/289
+2025-09-21T09:25:15.803Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:15.840Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:16.014Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:16.162Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:16.185Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:16.239Z [INFO]: 📝 Processed reviews batch 44/289
+2025-09-21T09:25:16.403Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:16.457Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:16.475Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:16.770Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:16.797Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:16.800Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:16.878Z [INFO]: 📝 Processed reviews batch 45/289
+2025-09-21T09:25:17.015Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:17.338Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:17.375Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:17.492Z [INFO]: 📝 Processed reviews batch 46/289
+2025-09-21T09:25:17.755Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:17.816Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:17.820Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:17.837Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:18.102Z [INFO]: 📝 Processed reviews batch 47/289
+2025-09-21T09:25:18.229Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:18.666Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:18.666Z [INFO]: 📝 Processed reviews batch 48/289
+2025-09-21T09:25:18.791Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:19.022Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:19.154Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:19.223Z [INFO]: 📝 Processed reviews batch 49/289
+2025-09-21T09:25:19.351Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:19.426Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:19.453Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:19.480Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:19.587Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:19.800Z [INFO]: 📝 Processed reviews batch 50/289
+2025-09-21T09:25:19.915Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:20.073Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:20.141Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:20.160Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:20.208Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:20.359Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:20.360Z [INFO]: 📝 Processed reviews batch 51/289
+2025-09-21T09:25:20.475Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:20.569Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:20.625Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:20.638Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:20.789Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:21.062Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:21.062Z [INFO]: 📝 Processed reviews batch 52/289
+2025-09-21T09:25:21.197Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:21.248Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:21.262Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:21.270Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:21.523Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:21.574Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:21.631Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:21.673Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:21.677Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:21.677Z [INFO]: 📝 Processed reviews batch 53/289
+2025-09-21T09:25:21.925Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:21.972Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:21.976Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:22.088Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:22.286Z [INFO]: 📝 Processed reviews batch 54/289
+2025-09-21T09:25:22.904Z [INFO]: 📝 Processed reviews batch 55/289
+2025-09-21T09:25:23.078Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:23.225Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:23.229Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:23.514Z [INFO]: 📝 Processed reviews batch 56/289
+2025-09-21T09:25:23.639Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:23.664Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:23.826Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:23.854Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:23.935Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:23.951Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:24.010Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:24.075Z [INFO]: 📝 Processed reviews batch 57/289
+2025-09-21T09:25:24.353Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:24.689Z [INFO]: 📝 Processed reviews batch 58/289
+2025-09-21T09:25:24.982Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:25.141Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:25.285Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:25.329Z [INFO]: 📝 Processed reviews batch 59/289
+2025-09-21T09:25:25.470Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:25.525Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:25.766Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:25.933Z [INFO]: 📝 Processed reviews batch 60/289
+2025-09-21T09:25:26.170Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:26.191Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:26.269Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:26.360Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:26.533Z [INFO]: 📝 Processed reviews batch 61/289
+2025-09-21T09:25:26.769Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:26.959Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:26.986Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:27.161Z [INFO]: 📝 Processed reviews batch 62/289
+2025-09-21T09:25:27.392Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:27.619Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:27.723Z [INFO]: 📝 Processed reviews batch 63/289
+2025-09-21T09:25:27.869Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:27.943Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:28.242Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:28.274Z [INFO]: 📝 Processed reviews batch 64/289
+2025-09-21T09:25:28.454Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:28.485Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:28.543Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:28.547Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:28.620Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:28.635Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:28.650Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:28.664Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:28.677Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:28.756Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:28.824Z [INFO]: 📝 Processed reviews batch 65/289
+2025-09-21T09:25:28.993Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:29.288Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:29.434Z [INFO]: 📝 Processed reviews batch 66/289
+2025-09-21T09:25:29.687Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:29.810Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:29.826Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:30.078Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:30.171Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:30.229Z [INFO]: 📝 Processed reviews batch 67/289
+2025-09-21T09:25:30.836Z [INFO]: 📝 Processed reviews batch 68/289
+2025-09-21T09:25:31.116Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:31.224Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:31.451Z [INFO]: 📝 Processed reviews batch 69/289
+2025-09-21T09:25:31.635Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:31.966Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:32.062Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:32.141Z [INFO]: 📝 Processed reviews batch 70/289
+2025-09-21T09:25:32.581Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:32.587Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:32.752Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:32.808Z [INFO]: 📝 Processed reviews batch 71/289
+2025-09-21T09:25:33.188Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:33.547Z [INFO]: 📝 Processed reviews batch 72/289
+2025-09-21T09:25:33.992Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:34.179Z [INFO]: 📝 Processed reviews batch 73/289
+2025-09-21T09:25:34.752Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:34.787Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:34.798Z [INFO]: 📝 Processed reviews batch 74/289
+2025-09-21T09:25:35.015Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:35.134Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:35.407Z [INFO]: 📝 Processed reviews batch 75/289
+2025-09-21T09:25:35.739Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:35.847Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:36.036Z [INFO]: 📝 Processed reviews batch 76/289
+2025-09-21T09:25:36.461Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:36.508Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:36.512Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:36.550Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:36.649Z [INFO]: 📝 Processed reviews batch 77/289
+2025-09-21T09:25:36.839Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:36.894Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:36.981Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:37.367Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:37.367Z [INFO]: 📝 Processed reviews batch 78/289
+2025-09-21T09:25:37.811Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:37.845Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:37.965Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:38.202Z [INFO]: 📝 Processed reviews batch 79/289
+2025-09-21T09:25:38.767Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:38.772Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:38.822Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:38.977Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:39.023Z [INFO]: 📝 Processed reviews batch 80/289
+2025-09-21T09:25:39.204Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:39.211Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:39.215Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:39.290Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:39.727Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:39.815Z [INFO]: 📝 Processed reviews batch 81/289
+2025-09-21T09:25:40.027Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:40.468Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:40.672Z [INFO]: 📝 Processed reviews batch 82/289
+2025-09-21T09:25:40.973Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:41.523Z [INFO]: 📝 Processed reviews batch 83/289
+2025-09-21T09:25:42.109Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:42.256Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:42.298Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:42.430Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:42.547Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:42.547Z [INFO]: 📝 Processed reviews batch 84/289
+2025-09-21T09:25:42.660Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:42.690Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:42.939Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:43.152Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:43.301Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:43.405Z [INFO]: 📝 Processed reviews batch 85/289
+2025-09-21T09:25:43.862Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:44.036Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:44.154Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:44.209Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:44.210Z [INFO]: 📝 Processed reviews batch 86/289
+2025-09-21T09:25:44.340Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:44.343Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:44.358Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:44.954Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:44.974Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:44.977Z [INFO]: 📝 Processed reviews batch 87/289
+2025-09-21T09:25:45.598Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:45.708Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:45.729Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:45.842Z [INFO]: 📝 Processed reviews batch 88/289
+2025-09-21T09:25:46.203Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:46.318Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:46.635Z [INFO]: 📝 Processed reviews batch 89/289
+2025-09-21T09:25:47.596Z [INFO]: 📝 Processed reviews batch 90/289
+2025-09-21T09:25:48.036Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:48.071Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:48.390Z [INFO]: 📝 Processed reviews batch 91/289
+2025-09-21T09:25:48.819Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:49.174Z [INFO]: 📝 Processed reviews batch 92/289
+2025-09-21T09:25:49.485Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:49.571Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:49.601Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:49.604Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:49.930Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:49.999Z [INFO]: 📝 Processed reviews batch 93/289
+2025-09-21T09:25:50.124Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:50.388Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:50.527Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:50.590Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:50.820Z [INFO]: 📝 Processed reviews batch 94/289
+2025-09-21T09:25:51.106Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:51.625Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:51.719Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:51.742Z [INFO]: 📝 Processed reviews batch 95/289
+2025-09-21T09:25:52.255Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:52.301Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:52.320Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:52.603Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:52.655Z [INFO]: 📝 Processed reviews batch 96/289
+2025-09-21T09:25:52.760Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:52.854Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:52.885Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:52.918Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:53.504Z [INFO]: 📝 Processed reviews batch 97/289
+2025-09-21T09:25:53.785Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:53.884Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:53.985Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:53.989Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.101Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.161Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.187Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.191Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.215Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.238Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.251Z [INFO]: 📝 Processed reviews batch 98/289
+2025-09-21T09:25:54.402Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.530Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.728Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.778Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.821Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.847Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.867Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.951Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:54.998Z [INFO]: 📝 Processed reviews batch 99/289
+2025-09-21T09:25:55.157Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:55.180Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:55.252Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:55.277Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:55.282Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:55.316Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:55.339Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:55.652Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:55.718Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:55.765Z [INFO]: 📝 Processed reviews batch 100/289
+2025-09-21T09:25:56.097Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:56.201Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:56.287Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:56.367Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:56.429Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:56.528Z [INFO]: 📝 Processed reviews batch 101/289
+2025-09-21T09:25:56.745Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:56.932Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:57.083Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:57.256Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:57.292Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:57.292Z [INFO]: 📝 Processed reviews batch 102/289
+2025-09-21T09:25:57.424Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:57.849Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:57.946Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:58.095Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:58.127Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:58.203Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:58.204Z [INFO]: 📝 Processed reviews batch 103/289
+2025-09-21T09:25:58.659Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:58.698Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:59.114Z [INFO]: 📝 Processed reviews batch 104/289
+2025-09-21T09:25:59.231Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:59.293Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:59.313Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:59.465Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:59.610Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:59.799Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:59.886Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:59.912Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:25:59.918Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:25:59.949Z [INFO]: 📝 Processed reviews batch 105/289
+2025-09-21T09:26:00.243Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:00.277Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:00.346Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:00.516Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:00.672Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:00.746Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:00.750Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:00.754Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:00.754Z [INFO]: 📝 Processed reviews batch 106/289
+2025-09-21T09:26:00.997Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:01.000Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:01.025Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:01.040Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:01.079Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:01.526Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:01.546Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:01.546Z [INFO]: 📝 Processed reviews batch 107/289
+2025-09-21T09:26:01.912Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:02.056Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:02.136Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:02.302Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:02.392Z [INFO]: 📝 Processed reviews batch 108/289
+2025-09-21T09:26:02.935Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:03.026Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:03.066Z [INFO]: 📝 Processed reviews batch 109/289
+2025-09-21T09:26:03.262Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:03.334Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:03.485Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:03.696Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:03.700Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:03.715Z [INFO]: 📝 Processed reviews batch 110/289
+2025-09-21T09:26:04.051Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:04.214Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:04.228Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:04.245Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:04.274Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:04.340Z [INFO]: 📝 Processed reviews batch 111/289
+2025-09-21T09:26:04.501Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:04.635Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:04.766Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:05.079Z [INFO]: 📝 Processed reviews batch 112/289
+2025-09-21T09:26:05.219Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:05.371Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:05.374Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:05.377Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:05.419Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:05.423Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:05.426Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:05.442Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:05.445Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:05.509Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:05.670Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:05.699Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:05.733Z [INFO]: 📝 Processed reviews batch 113/289
+2025-09-21T09:26:05.844Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:05.973Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:05.976Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:05.980Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:06.013Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:06.046Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:06.051Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:06.143Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:06.272Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:06.439Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:06.439Z [INFO]: 📝 Processed reviews batch 114/289
+2025-09-21T09:26:06.722Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:07.174Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:07.223Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:07.285Z [INFO]: 📝 Processed reviews batch 115/289
+2025-09-21T09:26:07.398Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:07.457Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:08.104Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:08.121Z [INFO]: 📝 Processed reviews batch 116/289
+2025-09-21T09:26:08.449Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:09.055Z [INFO]: 📝 Processed reviews batch 117/289
+2025-09-21T09:26:09.199Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:09.227Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:09.232Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:09.272Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:09.341Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:09.384Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:09.471Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:09.865Z [INFO]: 📝 Processed reviews batch 118/289
+2025-09-21T09:26:10.217Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:10.411Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:10.567Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:10.636Z [INFO]: 📝 Processed reviews batch 119/289
+2025-09-21T09:26:10.922Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:11.141Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:11.165Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:11.169Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:11.282Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:11.405Z [INFO]: 📝 Processed reviews batch 120/289
+2025-09-21T09:26:11.517Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:11.835Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:12.178Z [INFO]: 📝 Processed reviews batch 121/289
+2025-09-21T09:26:12.391Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:12.402Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:12.536Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:12.540Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:12.692Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:12.911Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:13.110Z [INFO]: 📝 Processed reviews batch 122/289
+2025-09-21T09:26:13.300Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:13.398Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:13.528Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:13.893Z [INFO]: 📝 Processed reviews batch 123/289
+2025-09-21T09:26:14.248Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:14.330Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:14.628Z [INFO]: 📝 Processed reviews batch 124/289
+2025-09-21T09:26:14.848Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:14.916Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:15.088Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:15.112Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:15.434Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:15.454Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:15.455Z [INFO]: 📝 Processed reviews batch 125/289
+2025-09-21T09:26:15.631Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:15.700Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:16.000Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:16.071Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:16.164Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:16.181Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:16.184Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:16.198Z [INFO]: 📝 Processed reviews batch 126/289
+2025-09-21T09:26:16.414Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:16.750Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:16.849Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:16.956Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:17.010Z [INFO]: 📝 Processed reviews batch 127/289
+2025-09-21T09:26:17.219Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:17.455Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:17.611Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:17.685Z [INFO]: 📝 Processed reviews batch 128/289
+2025-09-21T09:26:17.845Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:17.861Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:17.879Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:17.897Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:18.020Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:18.161Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:18.248Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:18.292Z [INFO]: 📝 Processed reviews batch 129/289
+2025-09-21T09:26:18.861Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:18.864Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:18.985Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:18.985Z [INFO]: 📝 Processed reviews batch 130/289
+2025-09-21T09:26:19.187Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:19.207Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:19.293Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:19.316Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:19.348Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:19.380Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:19.497Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:19.612Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:19.685Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:19.795Z [INFO]: 📝 Processed reviews batch 131/289
+2025-09-21T09:26:20.042Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:20.520Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:20.546Z [INFO]: 📝 Processed reviews batch 132/289
+2025-09-21T09:26:20.922Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:20.946Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:20.951Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:21.188Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:21.257Z [INFO]: 📝 Processed reviews batch 133/289
+2025-09-21T09:26:21.772Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:21.923Z [INFO]: 📝 Processed reviews batch 134/289
+2025-09-21T09:26:22.037Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:22.067Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:22.072Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:22.291Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:22.515Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:22.578Z [INFO]: 📝 Processed reviews batch 135/289
+2025-09-21T09:26:22.799Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:22.875Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:22.983Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:23.290Z [INFO]: 📝 Processed reviews batch 136/289
+2025-09-21T09:26:23.608Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:23.658Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:23.697Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:23.737Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:23.754Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:23.857Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:23.933Z [INFO]: 📝 Processed reviews batch 137/289
+2025-09-21T09:26:24.128Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:24.204Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:24.628Z [INFO]: 📝 Processed reviews batch 138/289
+2025-09-21T09:26:24.737Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:24.903Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:25.267Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:25.422Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:25.533Z [INFO]: 📝 Processed reviews batch 139/289
+2025-09-21T09:26:25.926Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:25.961Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:26.374Z [INFO]: 📝 Processed reviews batch 140/289
+2025-09-21T09:26:27.072Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:27.327Z [INFO]: 📝 Processed reviews batch 141/289
+2025-09-21T09:26:27.576Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:28.040Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:28.170Z [INFO]: 📝 Processed reviews batch 142/289
+2025-09-21T09:26:28.359Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:28.589Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:28.661Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:28.955Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:29.048Z [INFO]: 📝 Processed reviews batch 143/289
+2025-09-21T09:26:29.704Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:29.772Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:29.831Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:29.907Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:29.982Z [INFO]: 📝 Processed reviews batch 144/289
+2025-09-21T09:26:30.098Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:30.149Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:30.479Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:31.356Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:31.485Z [INFO]: 📝 Processed reviews batch 145/289
+2025-09-21T09:26:31.987Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:32.323Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:32.415Z [INFO]: 📝 Processed reviews batch 146/289
+2025-09-21T09:26:32.999Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:33.070Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:33.229Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:33.321Z [INFO]: 📝 Processed reviews batch 147/289
+2025-09-21T09:26:33.426Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:33.619Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:33.723Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:33.932Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:34.216Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:34.280Z [INFO]: 📝 Processed reviews batch 148/289
+2025-09-21T09:26:34.497Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:34.729Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:34.969Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:35.009Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:35.132Z [INFO]: 📝 Processed reviews batch 149/289
+2025-09-21T09:26:35.698Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:35.980Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:36.034Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:36.138Z [INFO]: 📝 Processed reviews batch 150/289
+2025-09-21T09:26:36.699Z [ERROR]: ❌ Error processing review: Validation error: Validation notEmpty on text failed,
+Validation error: Validation len on text failed
+2025-09-21T09:26:37.035Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:26:37.080Z [INFO]: 📝 Processed reviews batch 151/289
+2025-09-21T09:26:58.194Z [INFO]: 📁 Found reviews file: C:\Users\hemna\Downloads\reviews.json
+2025-09-21T09:26:58.198Z [INFO]: 🚀 Starting reviews data import process...
+2025-09-21T09:26:58.275Z [INFO]: ✅ JSON structure validation passed
+2025-09-21T09:26:58.276Z [INFO]:    - Products: 23
+2025-09-21T09:26:58.278Z [INFO]:    - Reviews: 14401
+2025-09-21T09:26:58.297Z [INFO]: ✅ Database connection established
+2025-09-21T09:26:58.298Z [INFO]: 📦 Processing 23 products...
+2025-09-21T09:26:58.424Z [INFO]: 📦 Processed products batch 1/1
+2025-09-21T09:26:58.527Z [INFO]: 📝 Processing 14401 reviews...
+2025-09-21T09:26:58.786Z [INFO]: 📝 Processed reviews batch 1/289
+2025-09-21T09:26:59.202Z [INFO]: 📝 Processed reviews batch 2/289
+2025-09-21T09:26:59.653Z [INFO]: 📝 Processed reviews batch 3/289
+2025-09-21T09:27:00.131Z [INFO]: 📝 Processed reviews batch 4/289
+2025-09-21T09:27:00.501Z [INFO]: 📝 Processed reviews batch 5/289
+2025-09-21T09:27:00.951Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:00.965Z [INFO]: 📝 Processed reviews batch 6/289
+2025-09-21T09:27:01.169Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:01.344Z [INFO]: 📝 Processed reviews batch 7/289
+2025-09-21T09:27:01.691Z [INFO]: 📝 Processed reviews batch 8/289
+2025-09-21T09:27:02.034Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:02.089Z [INFO]: 📝 Processed reviews batch 9/289
+2025-09-21T09:27:02.421Z [INFO]: 📝 Processed reviews batch 10/289
+2025-09-21T09:27:02.785Z [INFO]: 📝 Processed reviews batch 11/289
+2025-09-21T09:27:02.964Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:03.059Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:03.093Z [INFO]: 📝 Processed reviews batch 12/289
+2025-09-21T09:27:03.433Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:03.447Z [INFO]: 📝 Processed reviews batch 13/289
+2025-09-21T09:27:03.607Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:03.712Z [INFO]: 📝 Processed reviews batch 14/289
+2025-09-21T09:27:04.061Z [INFO]: 📝 Processed reviews batch 15/289
+2025-09-21T09:27:04.354Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:04.508Z [INFO]: 📝 Processed reviews batch 16/289
+2025-09-21T09:27:04.625Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:04.754Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:04.984Z [INFO]: 📝 Processed reviews batch 17/289
+2025-09-21T09:27:05.317Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:05.344Z [INFO]: 📝 Processed reviews batch 18/289
+2025-09-21T09:27:05.544Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:05.571Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:05.638Z [INFO]: 📝 Processed reviews batch 19/289
+2025-09-21T09:27:05.917Z [INFO]: 📝 Processed reviews batch 20/289
+2025-09-21T09:27:06.114Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:06.207Z [INFO]: 📝 Processed reviews batch 21/289
+2025-09-21T09:27:06.466Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:06.579Z [INFO]: 📝 Processed reviews batch 22/289
+2025-09-21T09:27:06.728Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:06.890Z [INFO]: 📝 Processed reviews batch 23/289
+2025-09-21T09:27:07.175Z [INFO]: 📝 Processed reviews batch 24/289
+2025-09-21T09:27:07.503Z [INFO]: 📝 Processed reviews batch 25/289
+2025-09-21T09:27:07.739Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:07.805Z [INFO]: 📝 Processed reviews batch 26/289
+2025-09-21T09:27:08.110Z [INFO]: 📝 Processed reviews batch 27/289
+2025-09-21T09:27:08.382Z [INFO]: 📝 Processed reviews batch 28/289
+2025-09-21T09:27:08.677Z [INFO]: 📝 Processed reviews batch 29/289
+2025-09-21T09:27:08.967Z [INFO]: 📝 Processed reviews batch 30/289
+2025-09-21T09:27:09.182Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:09.274Z [INFO]: 📝 Processed reviews batch 31/289
+2025-09-21T09:27:09.518Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:09.603Z [INFO]: 📝 Processed reviews batch 32/289
+2025-09-21T09:27:09.882Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:09.917Z [INFO]: 📝 Processed reviews batch 33/289
+2025-09-21T09:27:10.097Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:10.214Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:10.215Z [INFO]: 📝 Processed reviews batch 34/289
+2025-09-21T09:27:10.421Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:10.528Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:10.529Z [INFO]: 📝 Processed reviews batch 35/289
+2025-09-21T09:27:10.751Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:10.840Z [INFO]: 📝 Processed reviews batch 36/289
+2025-09-21T09:27:11.175Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:11.203Z [INFO]: 📝 Processed reviews batch 37/289
+2025-09-21T09:27:11.375Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:11.531Z [INFO]: 📝 Processed reviews batch 38/289
+2025-09-21T09:27:11.833Z [INFO]: 📝 Processed reviews batch 39/289
+2025-09-21T09:27:11.964Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:12.123Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:12.158Z [INFO]: 📝 Processed reviews batch 40/289
+2025-09-21T09:27:12.298Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:12.338Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:12.444Z [INFO]: 📝 Processed reviews batch 41/289
+2025-09-21T09:27:12.602Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:12.718Z [INFO]: 📝 Processed reviews batch 42/289
+2025-09-21T09:27:13.018Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:13.024Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:13.053Z [INFO]: 📝 Processed reviews batch 43/289
+2025-09-21T09:27:13.355Z [INFO]: 📝 Processed reviews batch 44/289
+2025-09-21T09:27:13.517Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:13.650Z [INFO]: 📝 Processed reviews batch 45/289
+2025-09-21T09:27:13.945Z [INFO]: 📝 Processed reviews batch 46/289
+2025-09-21T09:27:14.231Z [INFO]: 📝 Processed reviews batch 47/289
+2025-09-21T09:27:14.344Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:14.498Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:14.499Z [INFO]: 📝 Processed reviews batch 48/289
+2025-09-21T09:27:14.703Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:14.753Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:14.772Z [INFO]: 📝 Processed reviews batch 49/289
+2025-09-21T09:27:14.887Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:14.983Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:15.048Z [INFO]: 📝 Processed reviews batch 50/289
+2025-09-21T09:27:15.214Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:15.251Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:15.267Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:15.316Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:15.317Z [INFO]: 📝 Processed reviews batch 51/289
+2025-09-21T09:27:15.459Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:15.492Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:15.529Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:15.583Z [INFO]: 📝 Processed reviews batch 52/289
+2025-09-21T09:27:15.695Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:15.732Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:15.895Z [INFO]: 📝 Processed reviews batch 53/289
+2025-09-21T09:27:16.183Z [INFO]: 📝 Processed reviews batch 54/289
+2025-09-21T09:27:16.425Z [INFO]: 📝 Processed reviews batch 55/289
+2025-09-21T09:27:16.602Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:16.607Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:16.684Z [INFO]: 📝 Processed reviews batch 56/289
+2025-09-21T09:27:16.871Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:16.881Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:16.977Z [INFO]: 📝 Processed reviews batch 57/289
+2025-09-21T09:27:17.237Z [INFO]: 📝 Processed reviews batch 58/289
+2025-09-21T09:27:17.497Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:17.508Z [INFO]: 📝 Processed reviews batch 59/289
+2025-09-21T09:27:17.770Z [INFO]: 📝 Processed reviews batch 60/289
+2025-09-21T09:27:18.070Z [INFO]: 📝 Processed reviews batch 61/289
+2025-09-21T09:27:18.343Z [INFO]: 📝 Processed reviews batch 62/289
+2025-09-21T09:27:18.485Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:18.555Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:18.586Z [INFO]: 📝 Processed reviews batch 63/289
+2025-09-21T09:27:18.845Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:18.853Z [INFO]: 📝 Processed reviews batch 64/289
+2025-09-21T09:27:18.980Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:18.994Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:19.014Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:19.077Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:19.149Z [INFO]: 📝 Processed reviews batch 65/289
+2025-09-21T09:27:19.359Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:19.396Z [INFO]: 📝 Processed reviews batch 66/289
+2025-09-21T09:27:19.633Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:19.684Z [INFO]: 📝 Processed reviews batch 67/289
+2025-09-21T09:27:19.919Z [INFO]: 📝 Processed reviews batch 68/289
+2025-09-21T09:27:20.089Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:20.182Z [INFO]: 📝 Processed reviews batch 69/289
+2025-09-21T09:27:20.318Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:20.454Z [INFO]: 📝 Processed reviews batch 70/289
+2025-09-21T09:27:20.742Z [INFO]: 📝 Processed reviews batch 71/289
+2025-09-21T09:27:20.999Z [INFO]: 📝 Processed reviews batch 72/289
+2025-09-21T09:27:21.204Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:21.263Z [INFO]: 📝 Processed reviews batch 73/289
+2025-09-21T09:27:21.501Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:21.516Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:21.520Z [INFO]: 📝 Processed reviews batch 74/289
+2025-09-21T09:27:21.800Z [INFO]: 📝 Processed reviews batch 75/289
+2025-09-21T09:27:22.004Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:22.052Z [INFO]: 📝 Processed reviews batch 76/289
+2025-09-21T09:27:22.330Z [INFO]: 📝 Processed reviews batch 77/289
+2025-09-21T09:27:22.483Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:22.597Z [INFO]: 📝 Processed reviews batch 78/289
+2025-09-21T09:27:22.873Z [INFO]: 📝 Processed reviews batch 79/289
+2025-09-21T09:27:23.075Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:23.143Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:23.153Z [INFO]: 📝 Processed reviews batch 80/289
+2025-09-21T09:27:23.293Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:23.407Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:23.422Z [INFO]: 📝 Processed reviews batch 81/289
+2025-09-21T09:27:23.693Z [INFO]: 📝 Processed reviews batch 82/289
+2025-09-21T09:27:23.847Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:23.960Z [INFO]: 📝 Processed reviews batch 83/289
+2025-09-21T09:27:24.264Z [INFO]: 📝 Processed reviews batch 84/289
+2025-09-21T09:27:24.532Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:24.556Z [INFO]: 📝 Processed reviews batch 85/289
+2025-09-21T09:27:24.831Z [INFO]: 📝 Processed reviews batch 86/289
+2025-09-21T09:27:25.105Z [INFO]: 📝 Processed reviews batch 87/289
+2025-09-21T09:27:25.327Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:25.334Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:25.353Z [INFO]: 📝 Processed reviews batch 88/289
+2025-09-21T09:27:25.624Z [INFO]: 📝 Processed reviews batch 89/289
+2025-09-21T09:27:25.871Z [INFO]: 📝 Processed reviews batch 90/289
+2025-09-21T09:27:26.133Z [INFO]: 📝 Processed reviews batch 91/289
+2025-09-21T09:27:26.321Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:26.395Z [INFO]: 📝 Processed reviews batch 92/289
+2025-09-21T09:27:26.605Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:26.610Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:26.690Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:26.704Z [INFO]: 📝 Processed reviews batch 93/289
+2025-09-21T09:27:26.813Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:26.974Z [INFO]: 📝 Processed reviews batch 94/289
+2025-09-21T09:27:27.202Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:27.232Z [INFO]: 📝 Processed reviews batch 95/289
+2025-09-21T09:27:27.445Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:27.499Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:27.507Z [INFO]: 📝 Processed reviews batch 96/289
+2025-09-21T09:27:27.791Z [INFO]: 📝 Processed reviews batch 97/289
+2025-09-21T09:27:28.004Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:28.082Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:28.112Z [INFO]: 📝 Processed reviews batch 98/289
+2025-09-21T09:27:28.430Z [INFO]: 📝 Processed reviews batch 99/289
+2025-09-21T09:27:28.618Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:28.726Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:28.736Z [INFO]: 📝 Processed reviews batch 100/289
+2025-09-21T09:27:28.949Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:28.962Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:29.006Z [INFO]: 📝 Processed reviews batch 101/289
+2025-09-21T09:27:29.142Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:29.223Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:29.283Z [INFO]: 📝 Processed reviews batch 102/289
+2025-09-21T09:27:29.556Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:29.584Z [INFO]: 📝 Processed reviews batch 103/289
+2025-09-21T09:27:29.835Z [INFO]: 📝 Processed reviews batch 104/289
+2025-09-21T09:27:30.013Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:30.121Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:30.139Z [INFO]: 📝 Processed reviews batch 105/289
+2025-09-21T09:27:30.350Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:30.403Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:30.423Z [INFO]: 📝 Processed reviews batch 106/289
+2025-09-21T09:27:30.689Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:30.705Z [INFO]: 📝 Processed reviews batch 107/289
+2025-09-21T09:27:30.851Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:30.941Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:30.959Z [INFO]: 📝 Processed reviews batch 108/289
+2025-09-21T09:27:31.238Z [INFO]: 📝 Processed reviews batch 109/289
+2025-09-21T09:27:31.442Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:31.513Z [INFO]: 📝 Processed reviews batch 110/289
+2025-09-21T09:27:31.805Z [INFO]: 📝 Processed reviews batch 111/289
+2025-09-21T09:27:32.008Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:32.081Z [INFO]: 📝 Processed reviews batch 112/289
+2025-09-21T09:27:32.421Z [INFO]: 📝 Processed reviews batch 113/289
+2025-09-21T09:27:32.568Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:32.733Z [INFO]: 📝 Processed reviews batch 114/289
+2025-09-21T09:27:32.880Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:32.999Z [INFO]: 📝 Processed reviews batch 115/289
+2025-09-21T09:27:33.271Z [INFO]: 📝 Processed reviews batch 116/289
+2025-09-21T09:27:33.561Z [INFO]: 📝 Processed reviews batch 117/289
+2025-09-21T09:27:33.838Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:33.911Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:34.063Z [INFO]: 📝 Processed reviews batch 118/289
+2025-09-21T09:27:34.273Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:34.318Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:34.328Z [INFO]: 📝 Processed reviews batch 119/289
+2025-09-21T09:27:34.529Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:34.548Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:34.581Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:34.602Z [INFO]: 📝 Processed reviews batch 120/289
+2025-09-21T09:27:34.782Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:34.869Z [INFO]: 📝 Processed reviews batch 121/289
+2025-09-21T09:27:35.034Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:35.037Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:35.175Z [INFO]: 📝 Processed reviews batch 122/289
+2025-09-21T09:27:35.375Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:35.453Z [INFO]: 📝 Processed reviews batch 123/289
+2025-09-21T09:27:35.730Z [INFO]: 📝 Processed reviews batch 124/289
+2025-09-21T09:27:35.885Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:36.022Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:36.022Z [INFO]: 📝 Processed reviews batch 125/289
+2025-09-21T09:27:36.148Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:36.166Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:36.234Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:36.332Z [INFO]: 📝 Processed reviews batch 126/289
+2025-09-21T09:27:36.640Z [INFO]: 📝 Processed reviews batch 127/289
+2025-09-21T09:27:36.784Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:36.852Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:36.917Z [INFO]: 📝 Processed reviews batch 128/289
+2025-09-21T09:27:37.226Z [INFO]: 📝 Processed reviews batch 129/289
+2025-09-21T09:27:37.508Z [INFO]: 📝 Processed reviews batch 130/289
+2025-09-21T09:27:37.663Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:37.844Z [INFO]: 📝 Processed reviews batch 131/289
+2025-09-21T09:27:38.143Z [INFO]: 📝 Processed reviews batch 132/289
+2025-09-21T09:27:38.335Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:38.429Z [INFO]: 📝 Processed reviews batch 133/289
+2025-09-21T09:27:38.693Z [INFO]: 📝 Processed reviews batch 134/289
+2025-09-21T09:27:38.823Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:38.828Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:38.961Z [INFO]: 📝 Processed reviews batch 135/289
+2025-09-21T09:27:39.219Z [INFO]: 📝 Processed reviews batch 136/289
+2025-09-21T09:27:39.383Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:39.417Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:39.505Z [INFO]: 📝 Processed reviews batch 137/289
+2025-09-21T09:27:39.676Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:39.780Z [INFO]: 📝 Processed reviews batch 138/289
+2025-09-21T09:27:40.067Z [INFO]: 📝 Processed reviews batch 139/289
+2025-09-21T09:27:40.331Z [INFO]: 📝 Processed reviews batch 140/289
+2025-09-21T09:27:40.529Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:40.580Z [INFO]: 📝 Processed reviews batch 141/289
+2025-09-21T09:27:40.843Z [INFO]: 📝 Processed reviews batch 142/289
+2025-09-21T09:27:41.033Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:41.150Z [INFO]: 📝 Processed reviews batch 143/289
+2025-09-21T09:27:41.574Z [INFO]: 📝 Processed reviews batch 144/289
+2025-09-21T09:27:41.859Z [INFO]: 📝 Processed reviews batch 145/289
+2025-09-21T09:27:42.118Z [INFO]: 📝 Processed reviews batch 146/289
+2025-09-21T09:27:42.381Z [INFO]: 📝 Processed reviews batch 147/289
+2025-09-21T09:27:42.641Z [INFO]: 📝 Processed reviews batch 148/289
+2025-09-21T09:27:42.765Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:42.809Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:42.873Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:42.894Z [INFO]: 📝 Processed reviews batch 149/289
+2025-09-21T09:27:43.081Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:43.169Z [INFO]: 📝 Processed reviews batch 150/289
+2025-09-21T09:27:43.448Z [INFO]: 📝 Processed reviews batch 151/289
+2025-09-21T09:27:43.631Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:44.047Z [INFO]: 📝 Processed reviews batch 152/289
+2025-09-21T09:27:44.644Z [INFO]: 📝 Processed reviews batch 153/289
+2025-09-21T09:27:45.004Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:45.290Z [INFO]: 📝 Processed reviews batch 154/289
+2025-09-21T09:27:45.911Z [INFO]: 📝 Processed reviews batch 155/289
+2025-09-21T09:27:46.512Z [INFO]: 📝 Processed reviews batch 156/289
+2025-09-21T09:27:47.191Z [INFO]: 📝 Processed reviews batch 157/289
+2025-09-21T09:27:47.826Z [INFO]: 📝 Processed reviews batch 158/289
+2025-09-21T09:27:48.175Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:48.409Z [INFO]: 📝 Processed reviews batch 159/289
+2025-09-21T09:27:49.044Z [INFO]: 📝 Processed reviews batch 160/289
+2025-09-21T09:27:49.634Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:49.656Z [INFO]: 📝 Processed reviews batch 161/289
+2025-09-21T09:27:49.967Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:50.069Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:50.184Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:50.271Z [INFO]: 📝 Processed reviews batch 162/289
+2025-09-21T09:27:50.849Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:50.895Z [INFO]: 📝 Processed reviews batch 163/289
+2025-09-21T09:27:51.517Z [INFO]: 📝 Processed reviews batch 164/289
+2025-09-21T09:27:51.809Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:52.128Z [INFO]: 📝 Processed reviews batch 165/289
+2025-09-21T09:27:52.786Z [INFO]: 📝 Processed reviews batch 166/289
+2025-09-21T09:27:53.367Z [INFO]: 📝 Processed reviews batch 167/289
+2025-09-21T09:27:54.018Z [INFO]: 📝 Processed reviews batch 168/289
+2025-09-21T09:27:54.663Z [INFO]: 📝 Processed reviews batch 169/289
+2025-09-21T09:27:55.072Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:55.287Z [INFO]: 📝 Processed reviews batch 170/289
+2025-09-21T09:27:55.416Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:55.859Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:55.926Z [INFO]: 📝 Processed reviews batch 171/289
+2025-09-21T09:27:56.204Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:56.564Z [INFO]: 📝 Processed reviews batch 172/289
+2025-09-21T09:27:56.788Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:56.814Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:57.216Z [INFO]: 📝 Processed reviews batch 173/289
+2025-09-21T09:27:57.866Z [INFO]: 📝 Processed reviews batch 174/289
+2025-09-21T09:27:58.509Z [INFO]: 📝 Processed reviews batch 175/289
+2025-09-21T09:27:58.969Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:27:59.166Z [INFO]: 📝 Processed reviews batch 176/289
+2025-09-21T09:27:59.812Z [INFO]: 📝 Processed reviews batch 177/289
+2025-09-21T09:28:00.470Z [INFO]: 📝 Processed reviews batch 178/289
+2025-09-21T09:28:01.183Z [INFO]: 📝 Processed reviews batch 179/289
+2025-09-21T09:28:01.429Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:01.453Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:01.731Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:01.772Z [INFO]: 📝 Processed reviews batch 180/289
+2025-09-21T09:28:02.085Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:02.331Z [INFO]: 📝 Processed reviews batch 181/289
+2025-09-21T09:28:02.726Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:02.754Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:02.937Z [INFO]: 📝 Processed reviews batch 182/289
+2025-09-21T09:28:03.376Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:03.533Z [INFO]: 📝 Processed reviews batch 183/289
+2025-09-21T09:28:03.790Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:03.814Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:03.870Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:04.097Z [INFO]: 📝 Processed reviews batch 184/289
+2025-09-21T09:28:04.574Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:04.714Z [INFO]: 📝 Processed reviews batch 185/289
+2025-09-21T09:28:04.876Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:04.879Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:04.986Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:05.257Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:05.258Z [INFO]: 📝 Processed reviews batch 186/289
+2025-09-21T09:28:05.611Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:05.871Z [INFO]: 📝 Processed reviews batch 187/289
+2025-09-21T09:28:06.511Z [INFO]: 📝 Processed reviews batch 188/289
+2025-09-21T09:28:06.950Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:07.190Z [INFO]: 📝 Processed reviews batch 189/289
+2025-09-21T09:28:07.575Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:07.814Z [INFO]: 📝 Processed reviews batch 190/289
+2025-09-21T09:28:08.440Z [INFO]: 📝 Processed reviews batch 191/289
+2025-09-21T09:28:08.708Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:09.108Z [INFO]: 📝 Processed reviews batch 192/289
+2025-09-21T09:28:09.756Z [INFO]: 📝 Processed reviews batch 193/289
+2025-09-21T09:28:10.240Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:10.379Z [INFO]: 📝 Processed reviews batch 194/289
+2025-09-21T09:28:10.936Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:10.987Z [INFO]: 📝 Processed reviews batch 195/289
+2025-09-21T09:28:11.556Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:11.613Z [INFO]: 📝 Processed reviews batch 196/289
+2025-09-21T09:28:11.815Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:11.865Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:12.140Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:12.189Z [INFO]: 📝 Processed reviews batch 197/289
+2025-09-21T09:28:12.858Z [INFO]: 📝 Processed reviews batch 198/289
+2025-09-21T09:28:13.322Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:13.490Z [INFO]: 📝 Processed reviews batch 199/289
+2025-09-21T09:28:14.099Z [INFO]: 📝 Processed reviews batch 200/289
+2025-09-21T09:28:14.709Z [INFO]: 📝 Processed reviews batch 201/289
+2025-09-21T09:28:15.501Z [INFO]: 📝 Processed reviews batch 202/289
+2025-09-21T09:28:16.053Z [INFO]: 📝 Processed reviews batch 203/289
+2025-09-21T09:28:16.368Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:16.425Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:16.624Z [INFO]: 📝 Processed reviews batch 204/289
+2025-09-21T09:28:16.984Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:17.216Z [INFO]: 📝 Processed reviews batch 205/289
+2025-09-21T09:28:17.841Z [INFO]: 📝 Processed reviews batch 206/289
+2025-09-21T09:28:18.315Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:18.449Z [INFO]: 📝 Processed reviews batch 207/289
+2025-09-21T09:28:19.043Z [INFO]: 📝 Processed reviews batch 208/289
+2025-09-21T09:28:19.594Z [INFO]: 📝 Processed reviews batch 209/289
+2025-09-21T09:28:20.241Z [INFO]: 📝 Processed reviews batch 210/289
+2025-09-21T09:28:20.661Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:20.768Z [INFO]: 📝 Processed reviews batch 211/289
+2025-09-21T09:28:21.350Z [INFO]: 📝 Processed reviews batch 212/289
+2025-09-21T09:28:21.549Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:21.938Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:22.041Z [INFO]: 📝 Processed reviews batch 213/289
+2025-09-21T09:28:22.706Z [INFO]: 📝 Processed reviews batch 214/289
+2025-09-21T09:28:23.333Z [INFO]: 📝 Processed reviews batch 215/289
+2025-09-21T09:28:23.952Z [INFO]: 📝 Processed reviews batch 216/289
+2025-09-21T09:28:24.564Z [INFO]: 📝 Processed reviews batch 217/289
+2025-09-21T09:28:25.220Z [INFO]: 📝 Processed reviews batch 218/289
+2025-09-21T09:28:25.746Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:25.870Z [INFO]: 📝 Processed reviews batch 219/289
+2025-09-21T09:28:26.019Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:26.435Z [INFO]: 📝 Processed reviews batch 220/289
+2025-09-21T09:28:27.044Z [INFO]: 📝 Processed reviews batch 221/289
+2025-09-21T09:28:27.664Z [INFO]: 📝 Processed reviews batch 222/289
+2025-09-21T09:28:28.272Z [INFO]: 📝 Processed reviews batch 223/289
+2025-09-21T09:28:28.593Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:28.630Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:28.742Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:28.844Z [INFO]: 📝 Processed reviews batch 224/289
+2025-09-21T09:28:29.427Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:29.458Z [INFO]: 📝 Processed reviews batch 225/289
+2025-09-21T09:28:30.059Z [INFO]: 📝 Processed reviews batch 226/289
+2025-09-21T09:28:30.649Z [INFO]: 📝 Processed reviews batch 227/289
+2025-09-21T09:28:30.968Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:31.081Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:31.271Z [INFO]: 📝 Processed reviews batch 228/289
+2025-09-21T09:28:31.819Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:31.882Z [INFO]: 📝 Processed reviews batch 229/289
+2025-09-21T09:28:32.434Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:32.435Z [INFO]: 📝 Processed reviews batch 230/289
+2025-09-21T09:28:32.801Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:32.982Z [INFO]: 📝 Processed reviews batch 231/289
+2025-09-21T09:28:33.152Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:33.336Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:33.500Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:33.533Z [INFO]: 📝 Processed reviews batch 232/289
+2025-09-21T09:28:34.135Z [INFO]: 📝 Processed reviews batch 233/289
+2025-09-21T09:28:34.919Z [INFO]: 📝 Processed reviews batch 234/289
+2025-09-21T09:28:35.414Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:35.552Z [INFO]: 📝 Processed reviews batch 235/289
+2025-09-21T09:28:36.144Z [INFO]: 📝 Processed reviews batch 236/289
+2025-09-21T09:28:36.469Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:36.802Z [INFO]: 📝 Processed reviews batch 237/289
+2025-09-21T09:28:37.419Z [INFO]: 📝 Processed reviews batch 238/289
+2025-09-21T09:28:37.669Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:37.822Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:38.003Z [INFO]: 📝 Processed reviews batch 239/289
+2025-09-21T09:28:38.177Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:38.627Z [INFO]: 📝 Processed reviews batch 240/289
+2025-09-21T09:28:39.091Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:39.179Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:39.243Z [INFO]: 📝 Processed reviews batch 241/289
+2025-09-21T09:28:39.382Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:39.633Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:39.756Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:39.817Z [INFO]: 📝 Processed reviews batch 242/289
+2025-09-21T09:28:40.246Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:40.461Z [INFO]: 📝 Processed reviews batch 243/289
+2025-09-21T09:28:40.707Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:40.711Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:40.808Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:41.058Z [INFO]: 📝 Processed reviews batch 244/289
+2025-09-21T09:28:41.680Z [INFO]: 📝 Processed reviews batch 245/289
+2025-09-21T09:28:42.183Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:42.287Z [INFO]: 📝 Processed reviews batch 246/289
+2025-09-21T09:28:42.894Z [INFO]: 📝 Processed reviews batch 247/289
+2025-09-21T09:28:43.110Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:43.455Z [INFO]: 📝 Processed reviews batch 248/289
+2025-09-21T09:28:43.743Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:44.014Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:44.068Z [INFO]: 📝 Processed reviews batch 249/289
+2025-09-21T09:28:44.207Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:44.647Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:44.658Z [INFO]: 📝 Processed reviews batch 250/289
+2025-09-21T09:28:44.785Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:44.858Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:44.897Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:45.197Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:45.198Z [INFO]: 📝 Processed reviews batch 251/289
+2025-09-21T09:28:45.607Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:45.707Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:45.722Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:45.787Z [INFO]: 📝 Processed reviews batch 252/289
+2025-09-21T09:28:45.899Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:46.124Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:46.363Z [INFO]: 📝 Processed reviews batch 253/289
+2025-09-21T09:28:46.665Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:46.824Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:46.968Z [INFO]: 📝 Processed reviews batch 254/289
+2025-09-21T09:28:47.122Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:47.125Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:47.614Z [INFO]: 📝 Processed reviews batch 255/289
+2025-09-21T09:28:47.805Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:48.221Z [INFO]: 📝 Processed reviews batch 256/289
+2025-09-21T09:28:48.443Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:48.784Z [INFO]: 📝 Processed reviews batch 257/289
+2025-09-21T09:28:49.400Z [INFO]: 📝 Processed reviews batch 258/289
+2025-09-21T09:28:49.670Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:50.001Z [INFO]: 📝 Processed reviews batch 259/289
+2025-09-21T09:28:50.184Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:50.328Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:50.598Z [INFO]: 📝 Processed reviews batch 260/289
+2025-09-21T09:28:51.072Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:51.205Z [INFO]: 📝 Processed reviews batch 261/289
+2025-09-21T09:28:51.628Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:51.772Z [INFO]: 📝 Processed reviews batch 262/289
+2025-09-21T09:28:52.083Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:52.325Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:52.370Z [INFO]: 📝 Processed reviews batch 263/289
+2025-09-21T09:28:52.721Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:53.003Z [INFO]: 📝 Processed reviews batch 264/289
+2025-09-21T09:28:53.433Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:53.611Z [INFO]: 📝 Processed reviews batch 265/289
+2025-09-21T09:28:53.887Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:53.958Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:54.031Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:54.196Z [INFO]: 📝 Processed reviews batch 266/289
+2025-09-21T09:28:54.322Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:54.424Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:54.542Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:54.748Z [INFO]: 📝 Processed reviews batch 267/289
+2025-09-21T09:28:55.230Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:55.351Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:55.379Z [INFO]: 📝 Processed reviews batch 268/289
+2025-09-21T09:28:56.016Z [INFO]: 📝 Processed reviews batch 269/289
+2025-09-21T09:28:56.271Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:56.569Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:56.596Z [INFO]: 📝 Processed reviews batch 270/289
+2025-09-21T09:28:57.219Z [INFO]: 📝 Processed reviews batch 271/289
+2025-09-21T09:28:57.397Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:28:57.850Z [INFO]: 📝 Processed reviews batch 272/289
+2025-09-21T09:28:58.477Z [INFO]: 📝 Processed reviews batch 273/289
+2025-09-21T09:28:59.095Z [INFO]: 📝 Processed reviews batch 274/289
+2025-09-21T09:28:59.712Z [INFO]: 📝 Processed reviews batch 275/289
+2025-09-21T09:29:00.228Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:29:00.359Z [INFO]: 📝 Processed reviews batch 276/289
+2025-09-21T09:29:00.531Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:29:00.948Z [INFO]: 📝 Processed reviews batch 277/289
+2025-09-21T09:29:01.530Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:29:01.542Z [INFO]: 📝 Processed reviews batch 278/289
+2025-09-21T09:29:01.763Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:29:01.851Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:29:02.129Z [INFO]: 📝 Processed reviews batch 279/289
+2025-09-21T09:29:02.411Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:29:02.450Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:29:02.752Z [INFO]: 📝 Processed reviews batch 280/289
+2025-09-21T09:29:03.381Z [INFO]: 📝 Processed reviews batch 281/289
+2025-09-21T09:29:04.038Z [INFO]: 📝 Processed reviews batch 282/289
+2025-09-21T09:29:04.697Z [INFO]: 📝 Processed reviews batch 283/289
+2025-09-21T09:29:05.319Z [INFO]: 📝 Processed reviews batch 284/289
+2025-09-21T09:29:05.515Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:29:05.984Z [INFO]: 📝 Processed reviews batch 285/289
+2025-09-21T09:29:06.210Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:29:06.470Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:29:06.595Z [INFO]: 📝 Processed reviews batch 286/289
+2025-09-21T09:29:06.718Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:29:07.230Z [INFO]: 📝 Processed reviews batch 287/289
+2025-09-21T09:29:07.805Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:29:07.821Z [ERROR]: ❌ Error processing review: Validation error: Validation len on text failed
+2025-09-21T09:29:07.879Z [INFO]: 📝 Processed reviews batch 288/289
+2025-09-21T09:29:08.000Z [INFO]: 📝 Processed reviews batch 289/289
+2025-09-21T09:29:08.107Z [INFO]: 
+📊 IMPORT STATISTICS
+2025-09-21T09:29:08.108Z [INFO]: ==================
+2025-09-21T09:29:08.108Z [INFO]: Products processed: 23
+2025-09-21T09:29:08.109Z [INFO]: Products created: 0
+2025-09-21T09:29:08.109Z [INFO]: Products updated: 23
+2025-09-21T09:29:08.109Z [INFO]: Reviews processed: 14401
+2025-09-21T09:29:08.109Z [INFO]: Reviews created: 6886
+2025-09-21T09:29:08.110Z [INFO]: Reviews skipped: 7246
+2025-09-21T09:29:08.110Z [INFO]: Errors encountered: 269
+2025-09-21T09:29:08.110Z [WARN]: 
+⚠️  ERRORS ENCOUNTERED:
+2025-09-21T09:29:08.111Z [WARN]: 1. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.111Z [WARN]: 2. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.112Z [WARN]: 3. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.112Z [WARN]: 4. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.112Z [WARN]: 5. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.113Z [WARN]: 6. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.113Z [WARN]: 7. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.114Z [WARN]: 8. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.115Z [WARN]: 9. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.115Z [WARN]: 10. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.115Z [WARN]: 11. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.116Z [WARN]: 12. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.116Z [WARN]: 13. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.117Z [WARN]: 14. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.117Z [WARN]: 15. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.117Z [WARN]: 16. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.117Z [WARN]: 17. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.118Z [WARN]: 18. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.118Z [WARN]: 19. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.118Z [WARN]: 20. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.119Z [WARN]: 21. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.119Z [WARN]: 22. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.119Z [WARN]: 23. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.120Z [WARN]: 24. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.120Z [WARN]: 25. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.120Z [WARN]: 26. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.120Z [WARN]: 27. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.121Z [WARN]: 28. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.121Z [WARN]: 29. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.121Z [WARN]: 30. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.121Z [WARN]: 31. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.122Z [WARN]: 32. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.122Z [WARN]: 33. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.122Z [WARN]: 34. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.122Z [WARN]: 35. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.123Z [WARN]: 36. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.123Z [WARN]: 37. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.123Z [WARN]: 38. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.124Z [WARN]: 39. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.124Z [WARN]: 40. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.124Z [WARN]: 41. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.125Z [WARN]: 42. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.125Z [WARN]: 43. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.125Z [WARN]: 44. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.125Z [WARN]: 45. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.126Z [WARN]: 46. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.126Z [WARN]: 47. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.126Z [WARN]: 48. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.126Z [WARN]: 49. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.126Z [WARN]: 50. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.127Z [WARN]: 51. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.127Z [WARN]: 52. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.127Z [WARN]: 53. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.127Z [WARN]: 54. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.128Z [WARN]: 55. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.129Z [WARN]: 56. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.129Z [WARN]: 57. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.130Z [WARN]: 58. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.130Z [WARN]: 59. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.130Z [WARN]: 60. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.131Z [WARN]: 61. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.131Z [WARN]: 62. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.132Z [WARN]: 63. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.132Z [WARN]: 64. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.132Z [WARN]: 65. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.133Z [WARN]: 66. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.133Z [WARN]: 67. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.133Z [WARN]: 68. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.133Z [WARN]: 69. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.134Z [WARN]: 70. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.134Z [WARN]: 71. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.134Z [WARN]: 72. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.135Z [WARN]: 73. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.135Z [WARN]: 74. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.135Z [WARN]: 75. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.136Z [WARN]: 76. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.136Z [WARN]: 77. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.136Z [WARN]: 78. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.136Z [WARN]: 79. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.137Z [WARN]: 80. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.137Z [WARN]: 81. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.137Z [WARN]: 82. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.137Z [WARN]: 83. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.138Z [WARN]: 84. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.138Z [WARN]: 85. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.138Z [WARN]: 86. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.138Z [WARN]: 87. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.138Z [WARN]: 88. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.139Z [WARN]: 89. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.139Z [WARN]: 90. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.140Z [WARN]: 91. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.140Z [WARN]: 92. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.140Z [WARN]: 93. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.141Z [WARN]: 94. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.141Z [WARN]: 95. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.141Z [WARN]: 96. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.142Z [WARN]: 97. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.142Z [WARN]: 98. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.142Z [WARN]: 99. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.143Z [WARN]: 100. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.143Z [WARN]: 101. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.143Z [WARN]: 102. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.144Z [WARN]: 103. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.145Z [WARN]: 104. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.146Z [WARN]: 105. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.146Z [WARN]: 106. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.147Z [WARN]: 107. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.147Z [WARN]: 108. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.148Z [WARN]: 109. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.148Z [WARN]: 110. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.148Z [WARN]: 111. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.149Z [WARN]: 112. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.149Z [WARN]: 113. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.150Z [WARN]: 114. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.150Z [WARN]: 115. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.151Z [WARN]: 116. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.151Z [WARN]: 117. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.152Z [WARN]: 118. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.152Z [WARN]: 119. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.152Z [WARN]: 120. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.152Z [WARN]: 121. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.153Z [WARN]: 122. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.153Z [WARN]: 123. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.153Z [WARN]: 124. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.154Z [WARN]: 125. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.154Z [WARN]: 126. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.154Z [WARN]: 127. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.154Z [WARN]: 128. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.155Z [WARN]: 129. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.155Z [WARN]: 130. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.155Z [WARN]: 131. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.155Z [WARN]: 132. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.156Z [WARN]: 133. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.156Z [WARN]: 134. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.156Z [WARN]: 135. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.157Z [WARN]: 136. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.157Z [WARN]: 137. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.157Z [WARN]: 138. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.157Z [WARN]: 139. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.158Z [WARN]: 140. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.158Z [WARN]: 141. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.158Z [WARN]: 142. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.159Z [WARN]: 143. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.159Z [WARN]: 144. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.159Z [WARN]: 145. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.159Z [WARN]: 146. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.160Z [WARN]: 147. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.160Z [WARN]: 148. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.160Z [WARN]: 149. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.160Z [WARN]: 150. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.161Z [WARN]: 151. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.161Z [WARN]: 152. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.162Z [WARN]: 153. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.162Z [WARN]: 154. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.162Z [WARN]: 155. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.163Z [WARN]: 156. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.163Z [WARN]: 157. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.163Z [WARN]: 158. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.164Z [WARN]: 159. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.164Z [WARN]: 160. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.164Z [WARN]: 161. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.165Z [WARN]: 162. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.165Z [WARN]: 163. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.165Z [WARN]: 164. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.166Z [WARN]: 165. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.166Z [WARN]: 166. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.166Z [WARN]: 167. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.166Z [WARN]: 168. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.167Z [WARN]: 169. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.168Z [WARN]: 170. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.168Z [WARN]: 171. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.168Z [WARN]: 172. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.169Z [WARN]: 173. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.169Z [WARN]: 174. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.169Z [WARN]: 175. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.170Z [WARN]: 176. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.170Z [WARN]: 177. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.170Z [WARN]: 178. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.170Z [WARN]: 179. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.171Z [WARN]: 180. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.171Z [WARN]: 181. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.171Z [WARN]: 182. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.171Z [WARN]: 183. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.172Z [WARN]: 184. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.172Z [WARN]: 185. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.172Z [WARN]: 186. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.173Z [WARN]: 187. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.173Z [WARN]: 188. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.173Z [WARN]: 189. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.173Z [WARN]: 190. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.174Z [WARN]: 191. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.174Z [WARN]: 192. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.174Z [WARN]: 193. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.174Z [WARN]: 194. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.175Z [WARN]: 195. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.175Z [WARN]: 196. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.175Z [WARN]: 197. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.175Z [WARN]: 198. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.175Z [WARN]: 199. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.176Z [WARN]: 200. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.176Z [WARN]: 201. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.176Z [WARN]: 202. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.176Z [WARN]: 203. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.177Z [WARN]: 204. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.177Z [WARN]: 205. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.177Z [WARN]: 206. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.178Z [WARN]: 207. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.178Z [WARN]: 208. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.179Z [WARN]: 209. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.179Z [WARN]: 210. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.179Z [WARN]: 211. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.180Z [WARN]: 212. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.180Z [WARN]: 213. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.180Z [WARN]: 214. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.181Z [WARN]: 215. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.181Z [WARN]: 216. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.181Z [WARN]: 217. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.182Z [WARN]: 218. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.182Z [WARN]: 219. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.183Z [WARN]: 220. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.183Z [WARN]: 221. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.183Z [WARN]: 222. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.183Z [WARN]: 223. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.184Z [WARN]: 224. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.184Z [WARN]: 225. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.184Z [WARN]: 226. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.184Z [WARN]: 227. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.185Z [WARN]: 228. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.185Z [WARN]: 229. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.185Z [WARN]: 230. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.185Z [WARN]: 231. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.185Z [WARN]: 232. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.186Z [WARN]: 233. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.186Z [WARN]: 234. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.186Z [WARN]: 235. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.186Z [WARN]: 236. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.187Z [WARN]: 237. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.187Z [WARN]: 238. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.187Z [WARN]: 239. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.187Z [WARN]: 240. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.187Z [WARN]: 241. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.188Z [WARN]: 242. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.188Z [WARN]: 243. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.188Z [WARN]: 244. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.189Z [WARN]: 245. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.189Z [WARN]: 246. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.189Z [WARN]: 247. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.189Z [WARN]: 248. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.190Z [WARN]: 249. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.190Z [WARN]: 250. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.190Z [WARN]: 251. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.190Z [WARN]: 252. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.190Z [WARN]: 253. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.191Z [WARN]: 254. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.191Z [WARN]: 255. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.191Z [WARN]: 256. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.191Z [WARN]: 257. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.191Z [WARN]: 258. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.192Z [WARN]: 259. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.192Z [WARN]: 260. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.192Z [WARN]: 261. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.193Z [WARN]: 262. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.193Z [WARN]: 263. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.193Z [WARN]: 264. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.193Z [WARN]: 265. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.195Z [WARN]: 266. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.195Z [WARN]: 267. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.195Z [WARN]: 268. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.196Z [WARN]: 269. review: Validation error: Validation len on text failed
+2025-09-21T09:29:08.196Z [INFO]: ✅ Reviews data import completed successfully!
+2025-09-21T09:29:08.204Z [INFO]: 🔌 Database connection closed

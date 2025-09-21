@@ -1,0 +1,53 @@
+{
+  "name": "meesho-smart-review-summary",
+  "version": "1.0.0",
+  "description": "AI-powered review summary system for Meesho - Competition-quality POC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "test": "jest",
+    "seed": "node backend/scripts/seedDatabase.js",
+    "seed-fresh": "node backend/scripts/seedDatabase.js --clear",
+    "seed-no-ai": "node backend/scripts/seedDatabase.js --no-ai",
+    "demo": "npm run seed-fresh && npm run dev",
+    "quick-demo": "npm run seed && npm run dev",
+    "test:performance": "node backend/tests/performanceTest.js",
+    "test:ai": "node backend/tests/aiAccuracyTest.js",
+    "logs": "tail -f logs/combined.log"
+  },
+  "keywords": [
+    "ai",
+    "reviews",
+    "ecommerce",
+    "gemini",
+    "langgraph"
+  ],
+  "author": "Meesho AI Team",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.2.1",
+    "@langchain/google-genai": "^0.0.8",
+    "@langchain/langgraph": "^0.0.19",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "helmet": "^7.0.0",
+    "joi": "^17.11.0",
+    "jsonwebtoken": "^9.0.2",
+    "langchain": "^0.0.200",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.2",
+    "node-cron": "^3.0.3",
+    "sequelize": "^6.35.0",
+    "sqlite3": "^5.1.6",
+    "uuid": "^9.0.1",
+    "winston": "^3.10.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2",
+    "supertest": "^6.3.3"
+  }
+}

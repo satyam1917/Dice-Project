@@ -1,0 +1,14 @@
+2025-09-21T12:51:52.340Z [INFO]: 🗑️ Starting dataset clearing process...
+2025-09-21T12:51:52.363Z [INFO]: ✅ Database connection established
+2025-09-21T12:51:52.374Z [INFO]: 📊 Current dataset size:
+2025-09-21T12:51:52.375Z [INFO]:    Products: 35
+2025-09-21T12:51:52.375Z [INFO]:    Reviews: 13600
+2025-09-21T12:51:52.376Z [INFO]: 🗑️ Clearing all reviews...
+2025-09-21T12:51:52.610Z [INFO]: ✅ Deleted 13600 reviews
+2025-09-21T12:51:52.611Z [INFO]: 🗑️ Clearing all products...
+2025-09-21T12:51:52.617Z [INFO]: ✅ Deleted 35 products
+2025-09-21T12:51:52.620Z [INFO]: 📊 Dataset after clearing:
+2025-09-21T12:51:52.621Z [INFO]:    Products: 0
+2025-09-21T12:51:52.622Z [INFO]:    Reviews: 0
+2025-09-21T12:51:52.623Z [INFO]: ✅ Dataset cleared successfully!
+2025-09-21T12:51:52.625Z [INFO]: 🔌 Database connection closed

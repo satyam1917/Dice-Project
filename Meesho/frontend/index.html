@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meesho Enhanced Review System</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Roboto", sans-serif;
+        background-color: #f5f5f5;
+        color: #333;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+
+      .header {
+        background: linear-gradient(135deg, #ff6b35, #f7931e);
+        color: white;
+        padding: 2rem;
+        border-radius: 10px;
+        margin-bottom: 2rem;
+        text-align: center;
+      }
+
+      .header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .header p {
+        font-size: 1.2rem;
+        opacity: 0.9;
+      }
+
+      .status-bar {
+        background: white;
+        padding: 1rem;
+        border-radius: 8px;
+        margin-bottom: 2rem;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .status {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .status-indicator {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background-color: #4caf50;
+      }
+
+      .status-indicator.offline {
+        background-color: #f44336;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-bottom: 2rem;
+      }
+
+      .card {
+        background: white;
+        border-radius: 10px;
+        padding: 2rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.2s, box-shadow 0.2s;
+      }
+
+      .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+      }
+
+      .card h3 {
+        color: #ff6b35;
+        margin-bottom: 1rem;
+        font-size: 1.5rem;
+      }
+
+      .card p {
+        color: #666;
+        margin-bottom: 1.5rem;
+        line-height: 1.6;
+      }
+
+      .btn {
+        background: #ff6b35;
+        color: white;
+        border: none;
+        padding: 12px 24px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 1rem;
+        font-weight: 500;
+        transition: background 0.2s;
+        text-decoration: none;
+        display: inline-block;
+      }
+
+      .btn:hover {
+        background: #e55a2b;
+      }
+
+      .btn.secondary {
+        background: #2196f3;
+      }
+
+      .btn.secondary:hover {
+        background: #1976d2;
+      }
+
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+        margin-bottom: 2rem;
+      }
+
+      .stat-card {
+        background: white;
+        padding: 1.5rem;
+        border-radius: 8px;
+        text-align: center;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+
+      .stat-number {
+        font-size: 2rem;
+        font-weight: bold;
+        color: #ff6b35;
+        margin-bottom: 0.5rem;
+      }
+
+      .stat-label {
+        color: #666;
+        font-size: 0.9rem;
+      }
+
+      .api-section {
+        background: white;
+        padding: 2rem;
+        border-radius: 10px;
+        margin-bottom: 2rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      .api-section h3 {
+        color: #ff6b35;
+        margin-bottom: 1rem;
+      }
+
+      .api-endpoint {
+        background: #f8f9fa;
+        padding: 1rem;
+        border-radius: 6px;
+        margin: 0.5rem 0;
+        font-family: "Courier New", monospace;
+        border-left: 4px solid #ff6b35;
+      }
+
+      .method {
+        display: inline-block;
+        padding: 4px 8px;
+        border-radius: 4px;
+        font-size: 0.8rem;
+        font-weight: bold;
+        margin-right: 10px;
+      }
+
+      .method.get {
+        background: #4caf50;
+        color: white;
+      }
+
+      .method.post {
+        background: #2196f3;
+        color: white;
+      }
+
+      .features {
+        background: white;
+        padding: 2rem;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      .features h3 {
+        color: #ff6b35;
+        margin-bottom: 1.5rem;
+      }
+
+      .feature-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1rem;
+      }
+
+      .feature-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 0.5rem 0;
+      }
+
+      .feature-icon {
+        color: #4caf50;
+        font-size: 1.2rem;
+      }
+
+      .footer {
+        text-align: center;
+        padding: 2rem;
+        color: #666;
+        border-top: 1px solid #eee;
+        margin-top: 2rem;
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          padding: 10px;
+        }
+
+        .header h1 {
+          font-size: 2rem;
+        }
+
+        .grid {
+          grid-template-columns: 1fr;
+        }
+
+        .stats {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>🚀 Meesho Enhanced Review System</h1>
+        <p>AI-powered review analysis and management platform</p>
+      </div>
+
+      <div class="status-bar">
+        <div class="status">
+          <div class="status-indicator" id="statusIndicator"></div>
+          <span id="statusText">Checking system status...</span>
+        </div>
+        <button class="btn" onclick="checkSystemStatus()">
+          Refresh Status
+        </button>
+      </div>
+
+      <div class="stats">
+        <div class="stat-card">
+          <div class="stat-number" id="totalProducts">-</div>
+          <div class="stat-label">Total Products</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="totalReviews">-</div>
+          <div class="stat-label">Total Reviews</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="supportedLanguages">10</div>
+          <div class="stat-label">Languages</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="voiceReviews">-</div>
+          <div class="stat-label">Voice Reviews</div>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>📊 Review System</h3>
+          <p>
+            Analyze and manage product reviews with AI-powered insights,
+            sentiment analysis, and theme extraction.
+          </p>
+          <button class="btn" onclick="testEndpoint('/api/reviews')">
+            Test Reviews API
+          </button>
+        </div>
+
+        <div class="card">
+          <h3>🎤 Voice Input</h3>
+          <p>
+            Process voice reviews in multiple Indian languages with
+            speech-to-text conversion and automatic transcription.
+          </p>
+          <button
+            class="btn"
+            onclick="testEndpoint('/api/enhanced-reviews/voice-formats')"
+          >
+            Test Voice API
+          </button>
+        </div>
+
+        <div class="card">
+          <h3>🌐 Translation</h3>
+          <p>
+            Translate reviews between 10 Indian languages for better
+            accessibility and understanding.
+          </p>
+          <button
+            class="btn"
+            onclick="testEndpoint('/api/enhanced-reviews/supported-languages')"
+          >
+            Test Translation API
+          </button>
+        </div>
+
+        <div class="card">
+          <h3>📈 Analytics</h3>
+          <p>
+            View comprehensive analytics, language distribution, and business
+            intelligence insights.
+          </p>
+          <button class="btn" onclick="testEndpoint('/api/analytics')">
+            Test Analytics API
+          </button>
+        </div>
+
+        <div class="card">
+          <h3>📥 Data Import</h3>
+          <p>
+            Import review datasets from JSON files with automatic product
+            creation and AI analysis.
+          </p>
+          <button class="btn secondary" onclick="showImportInfo()">
+            Import Data
+          </button>
+        </div>
+
+        <div class="card">
+          <h3>🔍 Search & Filter</h3>
+          <p>
+            Advanced search functionality with keyword matching, sentiment
+            filtering, and language options.
+          </p>
+          <button class="btn secondary" onclick="testSearch()">
+            Test Search
+          </button>
+        </div>
+      </div>
+
+      <div class="api-section">
+        <h3>🔗 Available API Endpoints</h3>
+        <div class="api-endpoint">
+          <span class="method get">GET</span>/health - System health check
+        </div>
+        <div class="api-endpoint">
+          <span class="method get">GET</span>/api/products - Get all products
+        </div>
+        <div class="api-endpoint">
+          <span class="method get">GET</span>/api/reviews - Get all reviews
+        </div>
+        <div class="api-endpoint">
+          <span class="method get">GET</span
+          >/api/enhanced-reviews/supported-languages - Get supported languages
+        </div>
+        <div class="api-endpoint">
+          <span class="method get">GET</span>/api/enhanced-reviews/voice-formats
+          - Get voice formats
+        </div>
+        <div class="api-endpoint">
+          <span class="method get">GET</span
+          >/api/enhanced-reviews/language-stats - Get language statistics
+        </div>
+        <div class="api-endpoint">
+          <span class="method get">GET</span>/api/enhanced-reviews/voice-stats -
+          Get voice statistics
+        </div>
+        <div class="api-endpoint">
+          <span class="method post">POST</span>/api/enhanced-reviews/search -
+          Search reviews
+        </div>
+        <div class="api-endpoint">
+          <span class="method post">POST</span>/api/enhanced-reviews/translate -
+          Translate reviews
+        </div>
+        <div class="api-endpoint">
+          <span class="method post">POST</span>/api/enhanced-reviews/voice-input
+          - Process voice input
+        </div>
+        <div class="api-endpoint">
+          <span class="method post">POST</span
+          >/api/enhanced-reviews/import-dataset - Import dataset
+        </div>
+      </div>
+
+      <div class="features">
+        <h3>✨ Key Features</h3>
+        <div class="feature-list">
+          <div class="feature-item">
+            <span class="feature-icon">🤖</span>
+            <span>AI-powered review analysis</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🌐</span>
+            <span>10 Indian language support</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🎤</span>
+            <span>Voice input processing</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">📊</span>
+            <span>Advanced analytics</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🔍</span>
+            <span>Smart search & filtering</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">📈</span>
+            <span>Business intelligence</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🏷️</span>
+            <span>Theme extraction</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">💬</span>
+            <span>Sentiment analysis</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <p>
+          Meesho Enhanced Review System - Built with AI and modern web
+          technologies
+        </p>
+        <p>Backend running on: <strong>http://localhost:3000</strong></p>
+      </div>
+    </div>
+
+    <script>
+      const API_BASE = "http://localhost:3000";
+
+      async function checkSystemStatus() {
+        const statusIndicator = document.getElementById("statusIndicator");
+        const statusText = document.getElementById("statusText");
+
+        try {
+          const response = await fetch(`${API_BASE}/health`);
+          if (response.ok) {
+            const data = await response.json();
+            statusIndicator.className = "status-indicator";
+            statusText.textContent = "System Online - " + data.service;
+            await loadSystemStats();
+          } else {
+            throw new Error("Server not responding");
+          }
+        } catch (error) {
+          statusIndicator.className = "status-indicator offline";
+          statusText.textContent = "System Offline - " + error.message;
+        }
+      }
+
+      async function loadSystemStats() {
+        try {
+          // Load products
+          const productsResponse = await fetch(`${API_BASE}/api/products`);
+          if (productsResponse.ok) {
+            const productsData = await productsResponse.json();
+            document.getElementById("totalProducts").textContent =
+              productsData.data?.length || 0;
+          }
+
+          // Load language stats
+          const langResponse = await fetch(
+            `${API_BASE}/api/enhanced-reviews/language-stats`
+          );
+          if (langResponse.ok) {
+            const langData = await langResponse.json();
+            document.getElementById("totalReviews").textContent =
+              langData.data?.total_reviews || 0;
+          }
+
+          // Load voice stats
+          const voiceResponse = await fetch(
+            `${API_BASE}/api/enhanced-reviews/voice-stats`
+          );
+          if (voiceResponse.ok) {
+            const voiceData = await voiceResponse.json();
+            document.getElementById("voiceReviews").textContent =
+              voiceData.data?.total_voice_reviews || 0;
+          }
+        } catch (error) {
+          console.error("Error loading stats:", error);
+        }
+      }
+
+      async function testEndpoint(endpoint) {
+        try {
+          const response = await fetch(`${API_BASE}${endpoint}`);
+          const data = await response.json();
+
+          if (response.ok) {
+            alert(
+              `✅ ${endpoint}\n\nResponse: ${JSON.stringify(data, null, 2)}`
+            );
+          } else {
+            alert(`❌ ${endpoint}\n\nError: ${data.error || "Unknown error"}`);
+          }
+        } catch (error) {
+          alert(`❌ ${endpoint}\n\nError: ${error.message}`);
+        }
+      }
+
+      function showImportInfo() {
+        alert(
+          `📥 Data Import\n\nTo import data:\n1. Prepare a JSON file with products and reviews\n2. Use the /api/enhanced-reviews/import-dataset endpoint\n3. Supported formats: JSON\n4. Max file size: 100MB\n\nExample format:\n{\n  "products": [...],\n  "reviews": [...]\n}`
+        );
+      }
+
+      async function testSearch() {
+        const query = prompt("Enter search query:");
+        if (!query) return;
+
+        try {
+          const response = await fetch(
+            `${API_BASE}/api/enhanced-reviews/search`,
+            {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify({
+                query: query,
+                filters: {},
+                productId: "",
+              }),
+            }
+          );
+
+          const data = await response.json();
+
+          if (response.ok) {
+            alert(
+              `🔍 Search Results\n\nQuery: "${query}"\nTotal matches: ${
+                data.data?.total_matches || 0
+              }\n\nResponse: ${JSON.stringify(data, null, 2)}`
+            );
+          } else {
+            alert(`❌ Search Error\n\nError: ${data.error || "Unknown error"}`);
+          }
+        } catch (error) {
+          alert(`❌ Search Error\n\nError: ${error.message}`);
+        }
+      }
+
+      // Initialize on page load
+      document.addEventListener("DOMContentLoaded", function () {
+        checkSystemStatus();
+      });
+    </script>
+  </body>
+</html>
+

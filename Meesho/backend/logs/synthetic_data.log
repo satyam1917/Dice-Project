@@ -1,0 +1,38 @@
+2025-09-21T12:44:58.997Z [INFO]: 🚀 Starting synthetic data generation and import...
+2025-09-21T12:44:59.017Z [INFO]: ✅ Database connection established
+2025-09-21T12:44:59.018Z [INFO]: 📦 Generating synthetic products...
+2025-09-21T12:44:59.019Z [INFO]: 📦 Generated 10 products
+2025-09-21T12:44:59.020Z [INFO]: 📝 Generating synthetic reviews...
+2025-09-21T12:44:59.023Z [INFO]: 📝 Generated 345 reviews
+2025-09-21T12:44:59.024Z [INFO]: 📦 Importing products to database...
+2025-09-21T12:44:59.101Z [INFO]: 📦 Imported 10 products
+2025-09-21T12:44:59.102Z [INFO]: 📝 Importing reviews to database...
+2025-09-21T12:45:01.263Z [INFO]: 📝 Imported 345 reviews
+2025-09-21T12:45:01.265Z [INFO]: 
+📊 SYNTHETIC DATA GENERATION STATISTICS
+2025-09-21T12:45:01.265Z [INFO]: =======================================
+2025-09-21T12:45:01.266Z [INFO]: Products created: 10
+2025-09-21T12:45:01.266Z [INFO]: Reviews created: 345
+2025-09-21T12:45:01.266Z [INFO]: Average reviews per product: 34.5
+2025-09-21T12:45:01.267Z [INFO]: Errors encountered: 0
+2025-09-21T12:45:01.267Z [INFO]: ✅ Synthetic data generation and import completed successfully!
+2025-09-21T12:45:01.268Z [INFO]: 🔌 Database connection closed
+2025-09-21T12:52:08.779Z [INFO]: 🚀 Starting synthetic data generation and import...
+2025-09-21T12:52:08.787Z [INFO]: ✅ Database connection established
+2025-09-21T12:52:08.788Z [INFO]: 📦 Generating synthetic products...
+2025-09-21T12:52:08.790Z [INFO]: 📦 Generated 10 products
+2025-09-21T12:52:08.791Z [INFO]: 📝 Generating synthetic reviews...
+2025-09-21T12:52:08.796Z [INFO]: 📝 Generated 341 reviews
+2025-09-21T12:52:08.797Z [INFO]: 📦 Importing products to database...
+2025-09-21T12:52:08.867Z [INFO]: 📦 Imported 10 products
+2025-09-21T12:52:08.868Z [INFO]: 📝 Importing reviews to database...
+2025-09-21T12:52:10.903Z [INFO]: 📝 Imported 341 reviews
+2025-09-21T12:52:10.903Z [INFO]: 
+📊 SYNTHETIC DATA GENERATION STATISTICS
+2025-09-21T12:52:10.904Z [INFO]: =======================================
+2025-09-21T12:52:10.904Z [INFO]: Products created: 10
+2025-09-21T12:52:10.904Z [INFO]: Reviews created: 341
+2025-09-21T12:52:10.905Z [INFO]: Average reviews per product: 34.1
+2025-09-21T12:52:10.905Z [INFO]: Errors encountered: 0
+2025-09-21T12:52:10.905Z [INFO]: ✅ Synthetic data generation and import completed successfully!
+2025-09-21T12:52:10.907Z [INFO]: 🔌 Database connection closed
